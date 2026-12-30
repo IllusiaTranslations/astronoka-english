@@ -1,0 +1,136 @@
+﻿Key	Part	English	Note
+HOUSE:000110	House menu: help	Go back to the farm.	
+HOUSE:0002AC	House menu: help	This is the calendar. You can check the dates of the vegetable contests here.	
+HOUSE:000258	House menu: help	An information network for farmers, run by the Astro Co-op. It's a real treasure trove!	
+HOUSE:000214	House menu: help	Take a break on the porch. Let's have some tea and a nice long chat!	
+HOUSE:0001E4	House menu: help	Look at all the items you have.	
+HOUSE:0002F0	House menu: help	This machine crosses two seeds to make a new one. You can't grow great vegetables without it!	
+HOUSE:000190	House menu: help	This is our Baboo album. You can look at all the Baboos that have come here so far.	
+HOUSE:000128	House menu: help	Here we keep the Baboo you caught. They say there's a way to swap My Baboos with other people...	
+HOUSE:000350	House menu: help	Back	
+HOUSE:00036C	House menu: help	Items	
+HOUSE:00037C	House menu: help	Talk to Pete	
+HOUSE:00039C	House menu: help	Calendar	
+HOUSE:0003A8	House menu: help	Crossbreeder	
+HOUSE:0003B8	House menu: help	{+20}Messages\nNew today{>90}%3d\nUnread{>90}%3d\nTotal{>90}%3d	
+HOUSE:000408	Calendar: contests	Rank E	
+HOUSE:000414	Calendar: contests	Rank D	
+HOUSE:000420	Calendar: contests	Rank C	
+HOUSE:00042C	Calendar: contests	Rank B	
+HOUSE:000438	Calendar: contests	Rank A	
+HOUSE:000444	Calendar: contests	Rank S	
+HOUSE:000454	Calendar: contests	 %s Contest	
+HOUSE:000464	Calendar: contests	Astro King	
+HOUSE:000470	Calendar: contests	Candle Corn	
+HOUSE:000478	Calendar: contests	Helmet Bamboo	
+HOUSE:000484	Calendar: contests	Spiky Garlic	
+HOUSE:000490	Calendar: contests	Cosmo Carrot	
+HOUSE:00049C	Calendar: contests	Lotus Seat	
+HOUSE:0004A8	Calendar: contests	Bok Choy Tree	
+HOUSE:0004B4	Calendar: contests	Cauliball	
+HOUSE:0004C0	Calendar: contests	Perky Parsley	
+MAIN:0062A0	Contests: list and details	%d/%d {3}(%s){1}  %s\n%s {1}%s\n	
+MAIN:0062BC	Contests: list and details	{2}For {1}%s{>136}{2}Prize {1}%d{2}z\n\n	
+MAIN:005BF4	Contests: list and details	Mon	
+MAIN:005BF0	Contests: list and details	Tue	
+MAIN:005BEC	Contests: list and details	Wed	
+MAIN:005BE8	Contests: list and details	Thu	
+MAIN:005BE4	Contests: list and details	Fri	
+MAIN:005BE0	Contests: list and details	Sat	
+MAIN:005BDC	Contests: list and details	Sun	
+MAIN:0061AC	Contests: list and details	%s Contest	
+MAIN:006230	Contests: list and details	%s %s Contest	
+MAIN:00621C	Contests: list and details	%s Vegetable Contest	
+MAIN:0061D8	Contests: list and details	Theme Crop Contest	
+MAIN:0061EC	Contests: list and details	Special P Crop Contest	
+MAIN:006208	Contests: list and details	Damaged Contest	
+MAIN:006258	Contests: list and details	{2} It's over	
+MAIN:006268	Contests: list and details	Won (%d pts)	
+MAIN:006274	Contests: list and details	  No entry	
+MAIN:006280	Contests: list and details	 Last: 2nd 	
+MAIN:006290	Contests: list and details	 Last: bottom	
+MAIN:005E94	Contests: grades and kinds	Rookie	
+MAIN:005E8C	Contests: grades and kinds	Novice	
+MAIN:005E84	Contests: grades and kinds	Middle	
+MAIN:005E7C	Contests: grades and kinds	Expert	
+MAIN:005E3C	Contests: grades and kinds	Grand	
+MAIN:005E34	Contests: grades and kinds	All-Universe	
+MAIN:005E28	Contests: grades and kinds	Vegetable Music	
+MAIN:005E20	Contests: grades and kinds	Special 1	
+MAIN:005E18	Contests: grades and kinds	Special 2	
+MAIN:005E10	Contests: grades and kinds	Special 3	
+MAIN:005E08	Contests: grades and kinds	Special 4	
+MAIN:005DFC	Contests: grades and kinds	Giant	
+MAIN:005E6C	Contests: grades and kinds	Mini	
+MAIN:005DF4	Contests: grades and kinds	Health	
+MAIN:005E4C	Contests: grades and kinds	Poison	
+MAIN:005DEC	Contests: grades and kinds	Beauty	
+MAIN:005E50	Contests: grades and kinds	Ugly	
+MAIN:005E5C	Contests: grades and kinds	Nuisance	
+MAIN:005E64	Contests: grades and kinds	Yucky	
+MAIN:005E74	Contests: grades and kinds	Devil's	
+MAIN:005DE4	Contests: grades and kinds	Worst	
+MAIN:005EA0	Contests: what is judged	Price	
+MAIN:005EB4	Contests: what is judged	Good sound	
+MAIN:005EA8	Contests: what is judged	Bad sound	
+MAIN:005ECC	Contests: what is judged	Good aroma	
+MAIN:005EC0	Contests: what is judged	Bad aroma	
+MAIN:005EE4	Contests: what is judged	Good flavor	
+MAIN:005ED8	Contests: what is judged	Bad flavor	
+MAIN:005EFC	Contests: what is judged	Good shape	
+MAIN:005EF0	Contests: what is judged	Bad shape	
+MAIN:005F14	Contests: what is judged	Good texture	
+MAIN:005F08	Contests: what is judged	Bad texture	
+MAIN:005F28	Contests: what is judged	Sweetness	
+MAIN:005F20	Contests: what is judged	Spiciness	
+MAIN:005F3C	Contests: what is judged	Good nutrition	
+MAIN:005F30	Contests: what is judged	Bad nutrition	
+MAIN:005F54	Contests: what is judged	Good pattern	
+MAIN:005F48	Contests: what is judged	Bad pattern	
+MAIN:005F60	Contests: what is judged	Lightness	
+MAIN:005F68	Contests: what is judged	Smallness	
+MAIN:005F84	Contests: what is judged	Overall good sound	
+MAIN:005F70	Contests: what is judged	Overall bad sound	
+MAIN:005FA8	Contests: what is judged	Overall good aroma	
+MAIN:005F94	Contests: what is judged	Overall bad aroma	
+MAIN:005FD0	Contests: what is judged	Overall good flavor	
+MAIN:005FBC	Contests: what is judged	Overall bad flavor	
+MAIN:005FF8	Contests: what is judged	Overall good shape	
+MAIN:005FE4	Contests: what is judged	Overall bad shape	
+MAIN:00601C	Contests: what is judged	Overall good texture	
+MAIN:006008	Contests: what is judged	Overall bad texture	
+MAIN:006040	Contests: what is judged	Overall sweetness	
+MAIN:006030	Contests: what is judged	Overall spiciness	
+MAIN:006064	Contests: what is judged	Overall nutrition	
+MAIN:006050	Contests: what is judged	Overall bad nutrition	
+MAIN:006088	Contests: what is judged	Overall good pattern	
+MAIN:006074	Contests: what is judged	Overall bad pattern	
+MAIN:00609C	Contests: what is judged	Overall lightness	
+MAIN:0060AC	Contests: what is judged	Overall weight	
+MAIN:0060BC	Contests: what is judged	Overall smallness	
+MAIN:0060CC	Contests: what is judged	Overall size	
+MAIN:0060E8	Contests: what is judged	Overall quality	
+MAIN:0060DC	Contests: what is judged	Overall badness	
+MAIN:005BF8	Contests: farmers	Franny, Idol of Farming	
+MAIN:005C14	Contests: farmers	Baltan, Hero of Sombrero	
+MAIN:005C30	Contests: farmers	Temujin the Bounty Hunter	
+MAIN:005C44	Contests: farmers	Killer X, Masked Farmer	
+MAIN:005C58	Contests: farmers	Ernie the Drifter	
+MAIN:005C74	Contests: farmers	Poisoner, Dark Farmer	
+MAIN:005C8C	Contests: farmers	PS-T5 from Outer Space	
+MAIN:005CA8	Contests: farmers	Jennifer, Mystery Beauty	
+MAIN:005CC0	Contests: farmers	Lee of Pantaloon Town	
+MAIN:005CD4	Contests: farmers	Garcia, King of Pumpkins	
+MAIN:005CE8	Contests: farmers	Yoneyama the Nutritionist	
+MAIN:005CF8	Contests: farmers	Genji of Planet Rockalot	
+MAIN:005D28	Contests: farmers	Bob the Fiery	
+MAIN:005D38	Contests: farmers	Charles the Millionaire	
+MAIN:005D4C	Contests: farmers	Tentacle from Mars	
+MAIN:005D98	Contests: farmers	Fred of Ten-Gallon Village	
+MAIN:005DB0	Contests: farmers	Yamada of Planet Sunnyday	
+MAIN:005DC4	Contests: farmers	Kitamura the Rookie	
+MAIN:006418	Contests: judges	{3}Judge %c: {1}%s %s\n	
+MAIN:00640C	Contests: judges	(on a whim)	
+MAIN:0062D4	Contests: judges	{3}Judge A: {1}mostly price\n{3}Judge B: {1}rather price\n{3}Judge C: {1}roughly price\n	at most 86 letters
+MAIN:00632C	Contests: judges	{3}A {1}Star-Heavy/Roadwork/Tearful Bite\n{3}B {1}Wraith Print/Rare Shape/Sugary\n{3}C {1}Miracle Elixir/Tres Bien/Pungent\n	at most 110 letters, trait words as in the glossary
+MAIN:00639C	Contests: judges	{3}{1}All Hydrogen/Hellbound/Moving Shape\n{3}{1}Titanic/Doom Flavor/Hero Print\n{3}{1}Deadly Hot/Happy Scent/Angel Song\n	at most 111 letters, trait words as in the glossary

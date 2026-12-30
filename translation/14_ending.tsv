@@ -1,0 +1,27 @@
+﻿Key	Part	English	Note
+ENDING:000574	Ending: Pete and the letter	What an uproar that was yesterday! Everyone looked so happy.	
+ENDING:0005B8	Ending: Pete and the letter	I got carried away, too, and now my joints are a little...	
+ENDING:0005F0	Ending: Pete and the letter	Huh? There's a letter from the Astro Co-op. I wonder what it is?	
+ENDING:000634	Ending: Pete and the letter	Put the letter away?	
+ENDING:00064C	Ending: Pete and the letter	Looking back, it was a long, long road to the top of the universe. Let's keep going together!	
+ENDING:0006AC	Ending: Pete and the letter	Oh, there's something else in the envelope... Ah!	
+ENDING:000248	Ending: certificates	%s %2d/%d\nTitles won by January 1, Year %d\n\n	
+ENDING:000244	Ending: certificates	, 	between two titles, exactly 2 letters
+ENDING:000270	Ending: certificates	Chef's Friend	
+ENDING:00027C	Ending: certificates	Fellow Maniac	
+ENDING:00028C	Ending: certificates	Quiz Champion	
+ENDING:000298	Ending: certificates	Crossbreeder Master	
+ENDING:0002AC	Ending: certificates	Field Baron	
+ENDING:0002B4	Ending: certificates	Pete's Benefactor	
+ENDING:0002C4	Ending: certificates	Millionaire	
+ENDING:0002CC	Ending: certificates	Burdock Ball Love Machine	
+ENDING:0002E4	Ending: certificates	Damaged King	
+ENDING:0002F0	Ending: certificates	Pure Master	
+ENDING:0002FC	Ending: certificates	Speed King	
+ENDING:00030C	Ending: certificates	Greatest Farmer in the Universe	
+ENDING:000328	Ending: certificates	%s %2d/%d\nFarming Record\n\nCrops planted{>96}%8d\nHarvested{>96}%8d\nSales{>96}%8dz\nKinds of crops{>98}%5d/36\nCrosses made{>96}%8d\nStarted over{>96}%8d\nSeeds made{>96}%8d\nScrap Crops{>96}%8d	
+ENDING:0003CC	Ending: certificates	%s %2d/%d\nTrap Battle Record\n\nBattles, wins{>90}%4d/%4d\nWin rate{>96}%8d%%\nBaboos seen{>98}%4d/240\nGeneration{>96}%8d\nTraps broken{>96}%8d\nDamage{>96}%8dz\nBest Art Score{>96}%8d\n{>96}Y%d %d/%d	
+ENDING:000478	Ending: certificates	%s %2d/%d\nContest Record\n\nContests{>98}%5d/%2d\nEntries, wins{>90}%4d/%4d\nWin rate{>96}%8d%%\nPrize money{>96}%8dz\nBest score{>96}%8d\n	
+ENDING:000508	Ending: certificates	\n\nSaves{>96}%8d	at most 18 letters
+ENDING:00051C	Ending: certificates	%s %2d/%d\nBaboos Seen\n\n	
+ENDING:000534	Ending: certificates	%s %2d/%d\nContests Won\n\n	

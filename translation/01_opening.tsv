@@ -1,0 +1,180 @@
+﻿Key	Part	English	Note
+INIT:004020	Name screen and licence	Start your Astro Farmer registration?	
+INIT:00404C	Name screen and licence	Please write down your name.	
+INIT:003EA4	Name screen and licence	Please enter your name.	
+INIT:003EC0	Name screen and licence	8 letters	longer names do not fit the save data
+INIT:003BE4	Name screen and licence	A-Z, 0-9	
+INIT:003BD4	Name screen and licence	a-z, 0-9	
+INIT:003C04	Name screen and licence	Hiragana	
+INIT:003BF4	Name screen and licence	Hiragana 2	
+INIT:003C24	Name screen and licence	Katakana	
+INIT:003C14	Name screen and licence	Katakana 2	
+INIT:003BAC	Name screen and licence	OK	
+INIT:003BB4	Name screen and licence	Quit	
+INIT:003BBC	Name screen and licence	Back	
+INIT:003BC4	Name screen and licence	Next	
+INIT:003BCC	Name screen and licence	Prev	
+INIT:003ECC	Name screen and licence	The name is blank.	
+INIT:003EE0	Name screen and licence	Register as {3}%s{1}?\nIs that all right?	
+INIT:003F08	Name screen and licence	Stop your Astro Farmer registration and go back to the title screen?	
+INIT:003F58	Name screen and licence	Name{>75}%s\nSite\nKnickerbocker System\nTen-Gallon District\nClass 3 Asteroid <{82}%c-%2d>\n\nPartner{>75}Yes{>117}No\n\nStandard Farm Robot\n<Pete Unit 1>	Name, Site, Partner: the printed brackets are as wide as the words in pictures.tsv (licence 1 0-2), change both. Yes / No stand before printed boxes
+INIT:003FE0	Name screen and licence	Your registration is complete. As of today, you're a space farmer too!	
+INIT:00416C	Swapping with a second memory card	The space seed and My Baboo swap service will now start. Is that all right?	
+INIT:004120	Swapping with a second memory card	　　　　　　　%s\n{2}Seed Swap{1}  	the wide spaces in front are needed
+INIT:00410C	Swapping with a second memory card	%s\n{2}My Baboo{1}  	
+INIT:004140	Swapping with a second memory card	{3}Swap{1}	
+INIT:00414C	Swapping with a second memory card	None	
+INIT:004164	Swapping with a second memory card	 No	
+INIT:004070	Swapping with a second memory card	There is no My Baboo to swap.	
+INIT:004090	Swapping with a second memory card	Swap My Baboos between {5}%s{1} and {5}%s{1}?	
+INIT:0040B8	Swapping with a second memory card	The My Baboos have been swapped.	
+INIT:0040D4	Swapping with a second memory card	Seeds can't be swapped with a game that hasn't reached the ending.	
+INIT:0041B4	Swapping with a second memory card	The data will now be saved. Is that all right?	
+INIT:0041DC	Swapping with a second memory card	Keep swapping data?	
+INIT:0041FC	Swapping with a second memory card	Stop swapping data?	
+MENU:0033E4	Pete in the first days	Boss, our life as farmers finally begins today! Let's go to the field first.	
+MENU:003440	Pete in the first days	Boss, it's my job to help you out. I'm especially good at analyzing information!	
+MENU:0034A0	Pete in the first days	What is this place for? What kind of thing is this? Whenever you wonder about something...	
+MENU:0034FC	Pete in the first days	...try pressing △! I'll tell you everything I know about it.	
+MENU:003548	Pete in the first days	Be sure to press △ before you enter the field or connect to AstroNet.	
+MENU:0035A0	Pete in the first days	I can tell you right away how the crops are doing and whether there's new mail!	
+MENU:0035F4	Pete in the first days	Boss, have you heard of the Astro King? They call it the king of space vegetables.	
+MENU:00364C	Pete in the first days	Whoever grows the finest Astro King is the greatest farmer in the universe! I hope we can grow one some day!	
+MENU:00369C	Pete in the first days	They say it's very hard to breed and to grow, though... Let's do our best!	
+MENU:003718	Pete in the first days	Did you know, Boss? Good vegetables start with good seeds.	
+MENU:003770	Pete in the first days	"And for good seeds you need a ""Crossbreeder""... I wonder how we could get one."	
+HOUSE:02A768	Talking with Pete in the first days	Boss, let me introduce myself. I'm {3}PETE Unit 1{1}, a farm helper robot.	
+HOUSE:02A71C	Talking with Pete in the first days	"Please just call me ""Pete"". I look forward to working with you, Boss!"	
+HOUSE:02A8FC	Talking with Pete in the first days	Do you know where my name comes from, Boss? Heehee, let me tell you!	
+HOUSE:02A8C4	Talking with Pete in the first days	{3}P{1}lanter's\n{3}E{1}fficient\n{3}T{1}oiling	
+HOUSE:02A880	Talking with Pete in the first days	{3}E{1}quipment.\nTake the first letters and you get PETE: that's me, Pete!	
+HOUSE:02A850	Talking with Pete in the first days	"It's supposed to mean ""the best labor device for farming""."	
+HOUSE:02A7C8	Talking with Pete in the first days	Boss, how about some tea? Nothing beats green tea on a farmhouse porch!	
+HOUSE:02A818	Talking with Pete in the first days	It's nice and warm today. Oh, look! The cherry trees are in bloom.	
+HOUSE:02A938	Talking with Pete in the first days	Why do Stripe Potatoes have stripes, I wonder? It's a mystery, isn't it?	
+HOUSE:02A980	Talking with Pete in the first days	I can hear little birds singing. Even on a tiny planet like this, there are all kinds of living things.	
+MENU:00C93C	Field: lesson	This is our field! Right now, we only have this one.	
+MENU:00C978	Field: lesson	I've heard you can get more fields if you meet certain conditions...	
+MENU:00C9C0	Field: lesson	But let's leave that for now. As you can see, one field is divided into 6 blocks.	
+MENU:00CA0C	Field: lesson	You can plant one seed in each block and grow a vegetable from it. So, what should I explain first?	
+MENU:00C92C	Field: lesson	Planting seeds	
+MENU:00C918	Field: lesson	How crops grow	
+MENU:00C908	Field: lesson	Harvesting	
+MENU:00C8FC	Field: lesson	That's all	
+MENU:00C1C0	Field: lesson	All right! Let me explain how to plant seeds in the field.	
+MENU:00C1FC	Field: lesson	First, choose which of the 6 blocks to plant. Use the directional buttons.	
+MENU:00C248	Field: lesson	Once you've decided, press ○. You'll see a list of the seeds you have.	
+MENU:00C29C	Field: lesson	Choose a seed with the up and down buttons, then press ○.	
+MENU:00C2D8	Field: lesson	If you press △ here, you can see information about the seed. Please make good use of it!	
+MENU:00C330	Field: lesson	"When you press ○, I'll ask you ""Plant this seed?"" just to make sure."	
+MENU:00C378	Field: lesson	Press ○ if that's right, or × if you want to choose again.	
+MENU:00C3C0	Field: lesson	Press ○ and the planting is done! Let's plant the other blocks too.	
+MENU:00C430	Field: lesson	Seeds planted in the field sprout and keep growing until they become fine vegetables.	
+MENU:00C480	Field: lesson	Looking after the growing crops is my job. Leave it to me!	
+MENU:00C4C0	Field: lesson	But I can't decide when to harvest them. I need your instructions for that, Boss.	
+MENU:00C518	Field: lesson	Please look in on the field every day if you can, and check on the crops.	
+MENU:00C568	Field: lesson	Choose a block with a seed or crop and press △ to see the details.	
+MENU:00C5B8	Field: lesson	"Once a crop is ""ripe"", you can sell it. It won't give any seeds yet, though."	
+MENU:00C614	Field: lesson	"If it grows on until it's ""fully ripe"", you get 3 seeds too. Harvest it then!"	
+MENU:00C674	Field: lesson	If you leave it for too long, it withers and all that work goes to waste.	
+MENU:00C6B8	Field: lesson	How many days a crop needs until it's fully ripe depends on the kind. Press △ to check.	
+MENU:00C73C	Field: lesson	Harvesting is easy. Choose the block with the crop you want and press ○.	
+MENU:00C790	Field: lesson	"I'll ask you ""Harvest this crop?"" to make sure. Press ○ if that's right."	
+MENU:00C7E8	Field: lesson	After the harvest the block is clean, and you can plant a new seed right away.	
+MENU:00C830	Field: lesson	"Oh, and if you do this before the crop is ripe, you only ""clear"" the block."	
+MENU:00C888	Field: lesson	Then you get neither the crop nor any seeds. All it does is clean up the block.	
+MENU:00CA80	Field: lesson	All right! When you want to leave the field, press ×.	
+MENU:00CAC4	Field: lesson	Now then, let's grow lots of good vegetables!	
+MENU:00C02C	Field: work	{2}Seeds {3}0	
+MENU:00C038	Field: work	{2}Withered	
+MENU:00C048	Field: work	{2}Seeds {3}3	
+MENU:00C054	Field: work	{2}Seeds {3}2	
+MENU:00C060	Field: work	{2}Seeds {3}1	
+MENU:00C06C	Field: work	{2}Ripe	
+MENU:00C074	Field: work	{2}Growing	
+MENU:00C07C	Field: work	{2}Sprout	
+MENU:00C084	Field: work	{2}Planted	
+MENU:00C08C	Field: work	{4}Day {3}%2d	
+MENU:00C098	Field: work	{4}Clear{+20}{2}You can plant a seed here	
+MENU:00C0C4	Field: work	You can't plant seeds from storage.	
+MENU:00C0E0	Field: work	You don't have any seeds.	
+MENU:00C0F8	Field: work	Plant this seed?	
+MENU:00C10C	Field: work	Harvest this crop?	
+MENU:00C11C	Field: work	You have too many crops to harvest this one.	
+MENU:00C144	Field: work	You have too many seeds to harvest this one.	
+MENU:00C168	Field: work	Clear this block?	
+MENU:00C188	Field: work	The crop growing here will be thrown away. Is that all right?	
+MENU:00CB08	Field: work	Keep working in the field?	
+MENU:00BE74	Farm menu	Options	
+MENU:00BE80	Farm menu	Quit Game	
+MENU:00BE90	Farm menu	Load	
+MENU:00BE98	Farm menu	Save	
+MENU:00BEA0	Farm menu	Help	
+MENU:00BEA8	Farm menu	End Day	
+MENU:00BEB8	Farm menu	Bus Stop	
+MENU:00BEC4	Farm menu	Call Pedro	
+MENU:00BED4	Farm menu	Set Traps	
+MENU:00BEE4	Farm menu	Field	
+MENU:00BEE8	Farm menu	Binoculars	
+MENU:00BEF0	Farm menu	Home	
+MENU:00BBB8	Farm menu	Finish today's work and rest until tomorrow morning.	
+MENU:00BBE0	Farm menu	Finish today's work and rest until tomorrow morning. Some Baboos might come, so don't forget to set your traps.\n	
+MENU:00BC50	Farm menu	You can catch the bus into town here, but it only comes on Sundays and holidays.	
+MENU:00BCB8	Farm menu	Call the traveling salesman Pedro. He's so kind, he always comes right away!	
+MENU:00BD14	Farm menu	This is where you set traps to drive off the Baboos. Place them wisely, so that none get into the field.	
+MENU:00BD78	Farm menu	This is where you plant seeds and grow vegetables. It's the most important place!	
+MENU:00BDAC	Farm menu	See which Baboos are coming today. I'll tell you everything I've found out about each one.	
+MENU:00BE0C	Farm menu	This is our home. Here you can crossbreed seeds, connect to AstroNet or have a chat with me.	
+MENU:00BF68	Farm menu	Baboos coming{>110}%d	
+MENU:00BF80	Farm menu	Today's crops\nIn the field{>110}%2d\nReady to harvest{>110}%2d\nFully ripe{>110}%2d	
+MENU:00BFE0	Farm menu	Traps in place\nTraps{>110}%4d\nTotal power use{>110}%4d	
+MENU:00BA7C	Farm menu	Your game will be saved. Is that all right?	
+MENU:00BAA4	Farm menu	Load a saved game? The game you're playing will be lost.	
+MENU:00BEF4	Farm menu	Quit the game and go back to the title screen?	
+MENU:00BF34	Farm menu	The game you're playing will be lost. Is that all right?	
+MENU:00BAF8	Farm menu	Music and sound: On	
+MENU:00BB14	Farm menu	Music and sound: Off	
+MENU:00BB34	Farm menu	Sound output: Stereo	
+MENU:00BB4C	Farm menu	Sound output: Mono	
+MENU:00BB64	Farm menu	Button repeat: Fast	
+MENU:00BB80	Farm menu	Button repeat: Normal	
+MENU:00BB9C	Farm menu	Button repeat: Slow	
+MAIN:003C1C	Farm menu	Finish work for today?	
+MAIN:003D2C	Item lists	All crops	
+MAIN:003D34	Item lists	Family A crops	
+MAIN:003D40	Item lists	Family B crops	
+MAIN:003D4C	Item lists	Family C crops	
+MAIN:004330	Item lists	All crops	
+MAIN:004324	Item lists	Family A crops	
+MAIN:004318	Item lists	Family B crops	
+MAIN:00430C	Item lists	Family C crops	
+MAIN:006A0C	Save and load	Astronoka%d           Y%d %d/%d	title on the memory card: keep exactly 10 spaces, the game writes the player's name over them
+MAIN:0065DC	Save and load	{3} Empty	
+MAIN:0065E4	Save and load	{2} Can't be used	
+MAIN:0067EC	Save and load	Please select a file to load.	
+MAIN:0066E4	Save and load	The selected file will be loaded. Is that all right?	
+MAIN:006714	Save and load	Loading from the memory card in slot %d. Please don't remove the memory card.	
+MAIN:0067C8	Save and load	Your game has been loaded.	
+MAIN:006814	Save and load	Continue loading?	
+MAIN:0065C0	Save and load	Your game couldn't be loaded.	
+MAIN:0066C0	Save and load	There is no saved game to load.	
+MAIN:006784	Save and load	This file is from a different version. Loading was stopped.	
+MAIN:006A4C	Save and load	Please select a file to save to.	
+MAIN:00693C	Save and load	The selected file will be overwritten. Is that all right?	
+MAIN:00696C	Save and load	Your game will be saved to the selected file. Is that all right?	
+MAIN:0069A0	Save and load	Saving to the memory card in slot %d. Please don't remove the memory card.	
+MAIN:006A30	Save and load	Your game has been saved.	
+MAIN:006A7C	Save and load	Continue saving?	
+MAIN:006924	Save and load	Your game couldn't be saved.	
+MAIN:006884	Save and load	There aren't enough free blocks on the memory card in slot %d to save your game.	
+MAIN:0068D0	Save and load	There is no memory card in slot %d. Saving was stopped.	
+MAIN:0065F8	Save and load	Checking the memory card in slot %d.	
+MAIN:00663C	Save and load	There is no memory card in slot %d.	
+MAIN:006674	Save and load	The memory card in slot %d isn't formatted.	
+MAIN:006430	Save and load	The memory card in slot %d isn't formatted. Format it now?	
+MAIN:0064DC	Save and load	Formatting the memory card in slot %d. Please don't remove the memory card.	
+MAIN:006490	Save and load	Formatting of the memory card in slot %d was stopped.	
+MAIN:00654C	Save and load	The memory card in slot %d couldn't be formatted. Try again?	
+MAIN:00682C	Swapping with a second memory card	Please select file no. %d for the swap.	
+MAIN:006A94	Swapping with a second memory card	Please select a file for saving data no. %d.	
+MAIN:006864	Swapping with a second memory card	Keep swapping data?	

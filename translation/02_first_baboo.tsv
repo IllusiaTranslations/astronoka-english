@@ -1,0 +1,207 @@
+﻿Key	Part	English	Note
+MENU:0037E4	January 8: the first Baboo	Boss, we're in trouble! {3}Baboos{1}, the pests that raid fields, have shown up!	
+MENU:003824	January 8: the first Baboo	First, please look through the binoculars! Press ○ or left and right for details!	
+MENU:003888	January 8: the first Baboo	As you've seen, the Baboo is on its way here right now!	
+MENU:0038D0	January 8: the first Baboo	If we don't do something, it'll eat the vegetables we worked so hard to grow!	
+MENU:003918	January 8: the first Baboo	...Oh, that's right! In the luggage we brought along when we settled here...	
+MENU:00395C	January 8: the first Baboo	...Here they are! There were some traps for driving off Baboos in our luggage.	
+MENU:0039B0	January 8: the first Baboo	We have four kinds of traps: Spinner R, Spinner L, Jump Pad and Pete Scarecrow.	
+MENU:003A14	January 8: the first Baboo	Let's set them up in a good spot right away!	
+MENU:003A4C	January 8: the first Baboo	Luckily, there's a small open space in front of the field. Let's use that!	
+MENU:002E00	Binoculars	{1}Baboos expected today: %d	
+MENU:002D9C	Binoculars	{1}Look who's coming today... It's My Baboo!	
+MENU:002DC0	Binoculars	{1}Look! My Baboo is coming today!\nOther Baboos expected: %d	
+MENU:002D3C	Binoculars	On holidays, even Baboos take a day off.	
+MENU:002D5C	Binoculars	There are no Baboos in sight. It looks like none will raid the field today.	
+MENU:002E44	Binoculars	Keep using the binoculars?	
+MENU:002E3C	Binoculars	???	
+MENU:0025F4	Binoculars	Its persistence is legendary!	these descriptions are shown three at a time, one line each
+MENU:002614	Binoculars	This Baboo never gives up!	
+MENU:00263C	Binoculars	It's really quite persistent.	
+MENU:00265C	Binoculars	It's a rather persistent Baboo.	
+MENU:002684	Binoculars	It's neither persistent nor fickle.	
+MENU:0026A8	Binoculars	It seems a bit short on patience.	
+MENU:0026CC	Binoculars	It's fickle, so it goes home easily.	
+MENU:0026F0	Binoculars	It gets bored incredibly quickly.	
+MENU:002714	Binoculars	Its stamina is bottomless!	
+MENU:002738	Binoculars	It has plenty of stamina.	
+MENU:00275C	Binoculars	It has quite a lot of stamina.	
+MENU:002780	Binoculars	It has a fair bit of stamina.	
+MENU:0027A4	Binoculars	Its stamina is perfectly average.	
+MENU:0027C8	Binoculars	Its stamina seems a bit lacking.	
+MENU:0027EC	Binoculars	Its stamina seems quite low.	
+MENU:00280C	Binoculars	No stamina at all. Easy win!	
+MENU:002834	Binoculars	It has wings, so I think it can fly!	
+MENU:00285C	Binoculars	Heavy as lead! The heaviest of all!	
+MENU:002880	Binoculars	It's an incredibly heavy Baboo.	
+MENU:0028A0	Binoculars	It's quite a heavyweight.	
+MENU:0028BC	Binoculars	It's on the heavy side.	
+MENU:0028E0	Binoculars	Its weight is perfectly average.	
+MENU:0028F8	Binoculars	It's on the light side.	
+MENU:00291C	Binoculars	It's a lightweight Baboo.	
+MENU:002934	Binoculars	It's an incredibly light Baboo!	
+MENU:002954	Binoculars	It has the strongest jaws of all!	
+MENU:002974	Binoculars	It has tremendous jaw power.	
+MENU:002998	Binoculars	Its jaws seem quite strong.	
+MENU:0029B4	Binoculars	It has a fairly good bite.	
+MENU:0029D4	Binoculars	Its bite is average.	
+MENU:0029EC	Binoculars	Its bite seems a bit weak.	
+MENU:002A0C	Binoculars	Its bite isn't up to much.	
+MENU:002A2C	Binoculars	Its jaws are poorly developed.	
+MENU:002A4C	Binoculars	No other Baboo jumps like this!	
+MENU:002A6C	Binoculars	Watch out for its splendid jumps!	
+MENU:002A8C	Binoculars	It's quite a good jumper.	
+MENU:002AA8	Binoculars	It can jump fairly well.	
+MENU:002ACC	Binoculars	Its jumping is average.	
+MENU:002AE8	Binoculars	Its jumping seems a bit weak.	
+MENU:002B08	Binoculars	Its jumping is quite poor.	
+MENU:002B2C	Binoculars	It can hardly jump at all.	
+MENU:002B4C	Binoculars	A legendary king of kicks!	
+MENU:002B6C	Binoculars	It kicks like a horse!	
+MENU:002B88	Binoculars	Its legs are quite strong.	
+MENU:002BA4	Binoculars	Its kick is slightly strong.	
+MENU:002BC4	Binoculars	Its kick is average.	
+MENU:002BE0	Binoculars	Its kick seems a bit weak.	
+MENU:002C00	Binoculars	Weak legs seem to be its flaw.	
+MENU:002C20	Binoculars	It has no kick at all.	
+MENU:002C44	Binoculars	Its mighty arms smash anything!	
+MENU:002C68	Binoculars	It has tremendous arm strength.	
+MENU:002C88	Binoculars	Its arms are quite strong.	
+MENU:002CA4	Binoculars	Its arms are slightly strong.	
+MENU:002CC0	Binoculars	Its arm strength is average.	
+MENU:002CDC	Binoculars	Its arms seem a bit weak.	
+MENU:002CF8	Binoculars	Its arms are hardly a threat.	
+MENU:002D18	Binoculars	It seems to have no arm strength.	
+MENU:002114	Trap lesson: the Trap Field	This open space is where we'll battle the Baboos. Let's call it the {3}Trap Field{1}!	
+MENU:002170	Trap lesson: the Trap Field	The Baboo should come in over the southern bridge and head for the northern gate.	
+MENU:0021D8	Trap lesson: the Trap Field	If it gets through the northern gate, it'll reach our crops. We have to drive it off before that!	
+MENU:001FD4	Trap lesson: the Trap Field	Boss, is there anything else you'd like to ask?	
+MENU:002100	Trap lesson: the Trap Field	What are Baboos like?	
+MENU:0020EC	Trap lesson: the Trap Field	Do Baboos evolve?	
+MENU:0020D8	Trap lesson: the Trap Field	What kinds of traps exist?	
+MENU:0020C4	Trap lesson: the Trap Field	How do traps behave?	
+MENU:0020B0	Trap lesson: the Trap Field	What is trap power?	
+MENU:002098	Trap lesson: the Trap Field	How do I place traps?	
+MENU:002084	Trap lesson: the Trap Field	How do I change the view?	
+MENU:002074	Trap lesson: the Trap Field	What are the 3 bars?	
+MENU:00205C	Trap lesson: the Trap Field	Let's place the traps	
+MENU:002268	Trap lesson: the Trap Field	That's all	
+MENU:000004	Trap lesson: the Trap Field	Baboos come in over the southern bridge and walk straight to the northern gate, just like this.	
+MENU:000064	Trap lesson: the Trap Field	Baboos come in over the southern bridge and walk straight to the northern gate.	
+MENU:0000B8	Trap lesson: the Trap Field	The golden rule is to put traps along this route to get in the Baboo's way.	
+MENU:000100	Trap lesson: the Trap Field	But you can't put traps on the green blocks around the southern entrance and the northern gate.	
+MENU:000160	Trap lesson: the Trap Field	If we blocked those spots, we couldn't get in or out of our own house!	
+MENU:0001B0	Trap lesson: the Trap Field	So the first place to put a trap is somewhere on these 5 blocks!	
+MENU:00020C	Trap lesson: the Trap Field	So the first place to put a trap is on the 5 blocks in a straight line from the bridge to the gate.	
+MENU:000278	Trap lesson: the Trap Field	If you keep getting in its way, the Baboo gives up and goes home, or it runs out of stamina and flees.	
+MENU:0002E4	Trap lesson: the Trap Field	But if you can't slow it down or wear it out, it'll get into our field!	
+MENU:000350	Trap lesson: the Trap Field	Baboos seem to live in a big group somewhere on this planet.	
+MENU:00038C	Trap lesson: the Trap Field	They aren't very clever, so they walk right into traps. At first, it'll be a breeze.	
+MENU:0003EC	Trap lesson: the Trap Field	But there are so many of them, all with different abilities, and they keep evolving.	
+MENU:00044C	Trap lesson: the Trap Field	A trap that worked yesterday may stop working: they'll dodge it, or even smash it!	
+MENU:0004AC	Trap lesson: the Trap Field	"""No trap works forever!"" Please always keep that in mind.\n"	
+MENU:00051C	Trap lesson: the Trap Field	They say there are all kinds of traps out there.	
+MENU:000554	Trap lesson: the Trap Field	Some go off when a Baboo steps onto them, like the Jump Pad...	
+MENU:0005A4	Trap lesson: the Trap Field	...and others go off when a Baboo walks in front of them, like the fans.	
+MENU:0005F8	Trap lesson: the Trap Field	There also seem to be special traps that only go off when a Baboo touches them.	
+MENU:000650	Trap lesson: the Trap Field	What they do is different, too. Press △ to learn how each trap behaves.	
+MENU:0006B0	Trap lesson: the Trap Field	It's also important to listen to Pedro and check AstroNet. You can learn a lot that way.	
+MENU:000730	Trap lesson: the Trap Field	Let me tell you something really important that you need to know about placing traps.	
+MENU:000788	Trap lesson: the Trap Field	Most traps only work {3}once{1} for each Baboo!	
+MENU:0007C8	Trap lesson: the Trap Field	Take the Spinner, for example. It goes off when a Baboo steps on it, and spins the Baboo around.	
+MENU:000834	Trap lesson: the Trap Field	Now let's say the dizzy Baboo wanders about and steps on the Spinner again.	
+MENU:000894	Trap lesson: the Trap Field	But the Spinner won't move any more! Now it's not a trap, it's just a floorboard.	
+MENU:000914	Trap lesson: the Trap Field	You see, traps are more high-tech than they look. Every trap uses up power.	
+MENU:00096C	Trap lesson: the Trap Field	We're in space, after all! Even a plain wall or a pit is really an electric device.	
+MENU:0009C0	Trap lesson: the Trap Field	We're just a simple farm, so our power is limited. The number at the top left is the {3}power left{1}.	
+MENU:000A24	Trap lesson: the Trap Field	If it would drop below zero, you can't place any more traps.	
+MENU:000A60	Trap lesson: the Trap Field	We also have only 15 sockets, so you can place 15 traps at most.	
+MENU:000ABC	Trap lesson: the Trap Field	Please watch out for that.	
+MENU:000AF8	Trap lesson: the Trap Field	Now let me explain how to place traps.	
+MENU:000B20	Trap lesson: the Trap Field	First, move the cursor to the block where you want to put a trap.	
+MENU:000B68	Trap lesson: the Trap Field	The rule is to put it between the bridge and the gate, where Baboos always pass. Let's use this spot!	
+MENU:000BC4	Trap lesson: the Trap Field	Press ○ here, and you'll see a list of the traps you have.	
+MENU:000C0C	Trap lesson: the Trap Field	Let's say we choose the Spinner R and press ○. Now the trap is selected.	
+MENU:000C64	Trap lesson: the Trap Field	The rule is to put it between the bridge and the gate, where Baboos always pass.	
+MENU:000CA8	Trap lesson: the Trap Field	Choose a spot and press ○, and you'll see a list of the traps you have.	
+MENU:000D0C	Trap lesson: the Trap Field	Choose the {3}Spinner R{1} and press ○.	
+MENU:000D38	Trap lesson: the Trap Field	If you press △ here instead of ○, you can read the help for the trap.	
+MENU:000D8C	Trap lesson: the Trap Field	Were you able to see it?	
+MENU:000DA8	Trap lesson: the Trap Field	When you select the trap, the Spinner R appears on the field. See how the cursor turned yellow?	
+MENU:000E08	Trap lesson: the Trap Field	When you select the trap, the Spinner R appears on the field. The cursor has turned yellow.	
+MENU:000E68	Trap lesson: the Trap Field	Now you can move the trap around and change its position.	
+MENU:000EA8	Trap lesson: the Trap Field	Press ○ when you're happy with the spot. There, the trap is in place!	
+MENU:000F00	Trap lesson: the Trap Field	You can still move or remove traps after you've placed them.	
+MENU:000F3C	Trap lesson: the Trap Field	To move one, put the cursor on the trap and press ○. The rest is the same as before.	
+MENU:000F98	Trap lesson: the Trap Field	To take one back, put the cursor on the trap and press ×. You can use it again.	
+MENU:001004	Trap lesson: the Trap Field	Take back the Spinner R?	
+MENU:001030	Trap lesson: the Trap Field	Please take it back.	
+MENU:001044	Trap lesson: the Trap Field	When you've finished placing traps, press × on a block without a trap.	
+MENU:0010A4	Trap lesson: the Trap Field	Then you can go back to working in the house or the field.	
+MENU:0010F4	Trap lesson: the Trap Field	You can change the view while you place traps, and also while a Baboo is here.	
+MENU:001154	Trap lesson: the Trap Field	Press □ to switch between different views.	
+MENU:001190	Trap lesson: the Trap Field	You can also use R2 and L2 to turn the view.	
+MENU:0011D0	Trap lesson: the Trap Field	Please find the view that suits you best.	
+MENU:001204	Trap lesson: the Trap Field	You can't see them now, but when a Baboo comes, 3 bars appear in the corner.	
+MENU:00125C	Trap lesson: the Trap Field	I watch the Baboo very closely and show you my analysis right away!	
+MENU:0012C4	Trap lesson: the Trap Field	The blue bar at the top is the Baboo's stamina. Traps make it go down.	
+MENU:00131C	Trap lesson: the Trap Field	The yellow bar below that is its motivation. It goes down over time.	
+MENU:001370	Trap lesson: the Trap Field	When its stamina or its motivation gets very low, the Baboo goes home.	
+MENU:0013C8	Trap lesson: the Trap Field	And at the very bottom is the red bar. It only appears when a Baboo is dealing with a trap.	
+MENU:001428	Trap lesson: the Trap Field	It shows how well the Baboo resists that trap.	
+MENU:001460	Trap lesson: the Trap Field	If the red bar gets too long, the Baboo resists the trap, and it won't work.	
+MENU:0014C4	Trap lesson: the Trap Field	But if the red bar is short, that trap should keep working for a while.	
+MENU:002018	Trap lesson: Pete places the traps	Place the traps	
+MENU:002024	Trap lesson: Pete places the traps	I have more questions	
+MENU:002038	Trap lesson: Pete places the traps	Then we'll place the traps now. Is that all right?	
+MENU:001ED8	Trap lesson: Pete places the traps	All right, I'll place the traps just for today. There! All done.	
+MENU:001F24	Trap lesson: Pete places the traps	With this layout, I think we'll be safe for today at least. But...\n	
+MENU:001F68	Trap lesson: Pete places the traps	...it's the only layout stored in my memory. So from tomorrow on, it's up to you, Boss.	
+MENU:001EC0	Trap lesson: Pete places the traps	Explain this layout, part 1	
+MENU:001EA8	Trap lesson: Pete places the traps	Explain this layout, part 2	
+MENU:001E9C	Trap lesson: Pete places the traps	That's enough	
+MENU:0015A0	Trap lesson: Pete places the traps	Ahem! Let me explain, then. First, please look at the trap near the bridge.	
+MENU:0015F8	Trap lesson: Pete places the traps	This is the Spinner R. It spins the Baboo around and makes it lose its way.	
+MENU:001658	Trap lesson: Pete places the traps	"The R stands for ""right"": a Baboo that steps on it wanders off that way."	
+MENU:0016C0	Trap lesson: Pete places the traps	The Baboo comes straight over the bridge, steps on this Spinner R and gets turned to the right.	
+MENU:001730	Trap lesson: Pete places the traps	And that's where the Spinner L is waiting! It turns the Baboo to the left.	
+MENU:001794	Trap lesson: Pete places the traps	After being spun around twice in a row, the Baboo has no idea what's going on any more!	
+MENU:0017F8	Trap lesson: Pete places the traps	It tries to reach the gate, but it's so dizzy from the Spinner L that it goes back the way it came!	
+MENU:001870	Trap lesson: Pete places the traps	By now the Baboo has lost time, and two Spinners have drained its stamina. It must be pretty tired.	
+MENU:0018DC	Trap lesson: Pete places the traps	Placing an R and an L side by side like this is the basic way to use Spinners.	
+MENU:001930	Trap lesson: Pete places the traps	Next, the Jump Pad and the scarecrow that come after the two Spinners!	
+MENU:001984	Trap lesson: Pete places the traps	As I said about how traps behave, a Spinner only works once for each Baboo.	
+MENU:0019E0	Trap lesson: Pete places the traps	So the Spinner R won't do anything now, and the Baboo walks straight towards the gate.	
+MENU:001A38	Trap lesson: Pete places the traps	And here's the Jump Pad! This trap sends the Baboo flying off diagonally.	
+MENU:001A9C	Trap lesson: Pete places the traps	You choose where it lands by setting the direction of the trap. This time, it'll land here.	
+MENU:001B10	Trap lesson: Pete places the traps	We only have one right now, but with more Jump Pads you could put another one where it lands...	
+MENU:001B74	Trap lesson: Pete places the traps	...and make it jump again and again!	
+MENU:001BA8	Trap lesson: Pete places the traps	Jump Pads drain stamina too, so by now the Baboo should be worn out!	
+MENU:001C08	Trap lesson: Pete places the traps	But some Baboos just won't give up. So I put a Pete Scarecrow in front of the gate as our last defense.	
+MENU:001C68	Trap lesson: Pete places the traps	A scarecrow has a certain range. Any Baboo that comes inside gets scared and loses stamina.	
+MENU:001CE4	Trap lesson: Pete places the traps	...Well, that's about it! With all this in its way, we should drive it off today.	
+MENU:001D48	Trap lesson: Pete places the traps	I see. Then I'll leave the traps to you from now on, Boss.	
+MENU:001D90	Trap lesson: Pete places the traps	This layout will only hold for 3 days at best, you know. They might even get through tomorrow.	
+MENU:001DEC	Trap lesson: Pete places the traps	I know! Why don't you talk to Pedro and ask him to sell us some traps?	
+MENU:001E44	Trap lesson: Pete places the traps	We can't do any better than this with just the traps we have.	
+MENU:002538	Trap Field: work	Power left: %4d	
+MENU:002474	Trap Field: work	The trap ranges overlap. You can't place the trap here.	
+MENU:0024A8	Trap Field: work	There isn't enough power left. You can't place the trap.	
+MENU:0024FC	Trap Field: work	There's already a trap here. You can't place the trap.	
+MENU:0025AC	Trap Field: work	You can't place any more traps.	
+MENU:0025D8	Trap Field: work	You don't have any traps.	
+MENU:0024D8	Trap Field: work	Take back the %s?	
+MENU:002548	Trap Field: work	Take back all the traps on the Trap Field?	
+MENU:002590	Trap Field: work	Keep placing traps?	
+MENU:003ABC	Pete from January 9 to 15	Good morning, Boss! Growing vegetables is a lot harder now that the Baboos are coming, isn't it?	
+MENU:003B24	Pete from January 9 to 15	By the way, Pedro is going to sell us traps from today on. Shall we call him over right away?	
+MENU:003B98	Pete from January 9 to 15	Boss, Boss! I was cleaning the shed this morning, and I found something good!	
+MENU:003BE8	Pete from January 9 to 15	"5 traps called ""Shallow Pit""!"	
+MENU:003C20	Pete from January 9 to 15	A Shallow Pit is a really handy trap that can catch a Baboo. But...	
+MENU:003C68	Pete from January 9 to 15	...once it goes off, it's gone after that day. Let's save them for later.	
+MENU:003CB8	Pete from January 9 to 15	If you want to know more, choose the Shallow Pit in the item list and press △!	
+MENU:003D2C	Pete from January 9 to 15	Boss, have you been reading AstroNet?	
+MENU:003D64	Pete from January 9 to 15	Let's check it often so we don't miss any juicy news. I'm sure there's something useful!	
+MENU:003DD0	Pete from January 9 to 15	Good morning, Boss! We've been here for almost two weeks now. I'm getting used to the work, too.	
+MENU:003E3C	Pete from January 9 to 15	Oh, and Pedro says he'll have a new trap for sale every Monday for a while.	
+MENU:003E98	Pete from January 9 to 15	Boss, let's not forget to visit Pedro's shop every week!	

@@ -1,0 +1,137 @@
+﻿Key	Part	English	Note
+HOUSE:000704	Crossbreeding: choosing seeds	 Choose the seeds to cross.	
+HOUSE:000790	Crossbreeding: choosing seeds	The Crossbreeder is being upgraded. You can't use it until tomorrow morning.	
+HOUSE:0007C4	Crossbreeding: choosing seeds	You can't use seeds from storage for crossbreeding.	
+HOUSE:0007E4	Crossbreeding: choosing seeds	You need at least two seeds for crossbreeding.	
+HOUSE:000804	Crossbreeding: choosing seeds	You have too many kinds of seeds to make a new one.	
+HOUSE:000520	Crossbreeding: choosing seeds	Mendel	heading of a narrow column
+HOUSE:00052C	Crossbreeding: choosing seeds	 Family %c	
+HOUSE:0004D0	Crossbreeding: choosing seeds	\nThere are no possible crosses.	at most 35 letters
+HOUSE:000688	Crossbreeding: Pete's guess	%s... 	
+HOUSE:00061C	Crossbreeding: Pete's guess	Oops	
+HOUSE:000624	Crossbreeding: Pete's guess	Ah	
+HOUSE:00062C	Crossbreeding: Pete's guess	Well	
+HOUSE:000634	Crossbreeding: Pete's guess	Aah	
+HOUSE:00063C	Crossbreeding: Pete's guess	Hmm	
+HOUSE:000644	Crossbreeding: Pete's guess	Heehee	
+HOUSE:00064C	Crossbreeding: Pete's guess	Let's see	
+HOUSE:000658	Crossbreeding: Pete's guess	Whoa	
+HOUSE:000664	Crossbreeding: Pete's guess	I see	
+HOUSE:000670	Crossbreeding: Pete's guess	My, my	
+HOUSE:00067C	Crossbreeding: Pete's guess	Let me think	
+HOUSE:000690	Crossbreeding: Pete's guess	{4}%s{1}, 	
+HOUSE:00069C	Crossbreeding: Pete's guess	\n{4}%s{1}, 	
+HOUSE:0006A8	Crossbreeding: Pete's guess	{4}%s{1}...	
+HOUSE:0006B4	Crossbreeding: Pete's guess	Family %c	
+HOUSE:0006C0	Crossbreeding: Pete's guess	A rare one	at most 10 letters
+HOUSE:0006CC	Crossbreeding: Pete's guess	A crop	at most 7 letters
+HOUSE:0006D4	Crossbreeding: Pete's guess	A seed	at most 7 letters
+HOUSE:0006DC	Crossbreeding: Pete's guess	{1}, I think.\nCrossbreed them?	at most 38 letters
+HOUSE:00055C	Crossbreeding: chart	%s & %s\n \n {2}Mutation{>84}{1}%3d%%{>140}{2}MIN{1}%4d\n {2}Right kind{>84}{1}%3d%%{>140}{2}MAX{1}%4d\n {2}Forecast{>84}{1}%d.%02d{>140}{2}AVG{1}%4d\n \n{2} Crop{>100}Fam.{>132}Mendel{>178}Chance{1}\n	
+HOUSE:0005FC	Crossbreeding: chart	{>104}%c{>132}%4d{>176}%3d%%\n	
+HOUSE:00060C	Crossbreeding: chart	{>176}%3d%%\n	
+HOUSE:0005E0	Crossbreeding: chart	???	
+HOUSE:0005E8	Crossbreeding: chart	Booster	at most 7 letters
+HOUSE:0005F0	Crossbreeding: chart	Scrap	at most 8 letters
+HOUSE:000840	Crossbreeding: result	{3}%s{1}\nhas been made!	
+HOUSE:000854	Crossbreeding: result	You have no room for more seeds,\nso it goes into storage.	
+HOUSE:000880	Crossbreeding: result	Unfortunately, it turned into a {3}Scrap Crop{1}.	
+HOUSE:0008B4	Crossbreeding: result	You're out of seeds. This ends the crossbreeding.	
+HOUSE:0008E4	Crossbreeding: result	There's no room left for seeds. This ends the crossbreeding.	
+HOUSE:000920	Crossbreeding: result	Keep crossbreeding?	
+HOUSE:00095C	Calendar: contest place	\n\nContest: %s	
+HOUSE:02A6CC	AstroNet: messages of the reader	Connecting to AstroNet...	
+HOUSE:02A6F0	AstroNet: messages of the reader	Unread messages: %d	
+HOUSE:02A708	AstroNet: messages of the reader	No unread messages.	
+HOUSE:02A6A0	AstroNet: messages of the reader	{2}Title{1}{>40}%s\n{2}From{1}{>40}%s\n{2}Date{1}{>40}%4d/%d/%d\n\n	
+HOUSE:02A9D8	Small talk with Pete: first year	Pedro seems to have taken a liking to us. But what an odd person, don't you think?	
+HOUSE:02AA30	Small talk with Pete: first year	The Baboos seem to live on the far side of this planet. Every day, they set out early and walk here.	
+HOUSE:02AA8C	Small talk with Pete: first year	"They say the official name of Ten-Gallon Village is ""Astro Co-op Ten-Gallon Station""."	
+HOUSE:02AAE0	Small talk with Pete: first year	They say quilts filled with Baboo feathers are wonderful to sleep in. I'm a bit surprised!	
+HOUSE:02AB3C	Small talk with Pete: first year	I stepped on a Spinner by mistake while I was placing traps... Now I feel sick.	
+HOUSE:02AB9C	Small talk with Pete: first year	I hear the guy in glasses in Ten-Gallon Village is there to propose to someone. I hope it goes well!	
+HOUSE:02ABFC	Small talk with Pete: first year	When Baboos are scared of a scarecrow with my face... I have mixed feelings about that.	
+HOUSE:02AC4C	Small talk with Pete: first year	The sun is getting stronger and stronger. Summer is almost here!	
+HOUSE:02AC88	Small talk with Pete: first year	Rumor has it that Baboos come in all sorts of shapes.	
+HOUSE:02ACCC	Small talk with Pete: first year	Summer is finally here! Listen, you can hear the cicadas.	
+HOUSE:02AD10	Small talk with Pete: first year	"Pedro's shop is selling a new trap called a ""fan"". Have we bought one yet?"	
+HOUSE:02AD70	Small talk with Pete: first year	When I'm crossbreeding in the dark shed, I lose all sense of time. It feels a little dangerous...	
+HOUSE:02ADD4	Small talk with Pete: first year	There's someone called Abdul on a planet not far from here who just loves Burdock Balls, I hear.	
+HOUSE:02AE2C	Small talk with Pete: first year	"""Carrots mean nutrition, and nutrition means carrots!"" That's what one of the villagers said."	
+HOUSE:02AE78	Small talk with Pete: first year	Phew, time for a break! You're sweating a lot, Boss. I don't sweat at all. Heehee!	
+HOUSE:02AED8	Small talk with Pete: first year	I feel like the Baboos are getting stronger, little by little. Is this what they call evolution?	
+HOUSE:02AF34	Small talk with Pete: first year	Nothing beats barley tea on a farm in summer! Not that I can drink it.	
+HOUSE:02AF80	Small talk with Pete: first year	February 10 is the day when people began to settle in the Knickerbocker System. I love holidays!	
+HOUSE:02AFE4	Small talk with Pete: first year	By the way, they say the sun at the center of the Knickerbocker System is artificial.	
+HOUSE:02B034	Small talk with Pete: first year	Summer is half over, and it's hotter than ever. Even a robot like me finds it hard to bear!	
+HOUSE:02B084	Small talk with Pete: first year	About the fans in Pedro's shop... Couldn't we use one to cool ourselves down?	
+HOUSE:02B0D8	Small talk with Pete: first year	I hear there's a terribly rich farming family on a big planet far away from here. I envy them!	
+HOUSE:02B134	Small talk with Pete: first year	Phew, let's take a break. Oh, I have some ice cream that a lady in the village gave me!	
+HOUSE:02B198	Small talk with Pete: first year	The Baboos walk all day in this blazing heat to get here. They're our enemies, but it must be tough.	
+HOUSE:02B1EC	Small talk with Pete: first year	March is a month without holidays. It's a little sad without a special day off, isn't it?	
+HOUSE:02B244	Small talk with Pete: first year	I just noticed something: why don't Baboos come on days off? They must have the same calendar!	
+HOUSE:02B2A8	Small talk with Pete: first year	By the way, where does Pedro live? Oh, I see, the shop must be his home!	
+HOUSE:02B300	Small talk with Pete: first year	Maybe I'm imagining it, but it's a little cooler today. Autumn is coming, step by step.	
+HOUSE:02B358	Small talk with Pete: first year	We've been here for almost half a year. This house already feels like home to me.	
+HOUSE:02B3B4	Small talk with Pete: first year	Autumn is finally here! Look how red the leaves in the garden are.	
+HOUSE:02B400	Small talk with Pete: first year	Did you know? Even when you bake a Stripe Potato, the stripes stay on!	
+HOUSE:02B44C	Small talk with Pete: first year	Everyone says that at the village co-op, it's the wife who wears the pants. What does that mean, Boss?	
+HOUSE:02B4B4	Small talk with Pete: first year	Would you like some pickled Star Turnip? It goes very well with tea!	
+HOUSE:02B4F0	Small talk with Pete: first year	I hear the Old Timer in Ten-Gallon Village is 73 this year. So full of energy!	
+HOUSE:02B53C	Small talk with Pete: first year	This month is the Harvest Festival, with three days off in a row. We can really take it easy!	
+HOUSE:02B590	Small talk with Pete: first year	I'm very curious about the food of the chef in Ten-Gallon Village. I wonder what it's like?	
+HOUSE:02B5EC	Small talk with Pete: first year	They say autumn makes you sentimental. But I'm so happy that I don't feel sentimental at all!	
+HOUSE:02B640	Small talk with Pete: first year	The short autumn is passing by. The days are getting shorter, and winter is coming closer.	
+HOUSE:02B69C	Small talk with Pete: first year	It's winter through and through now. Shoveling snow every morning is hard work!	
+HOUSE:02B6D4	Small talk with Pete: first year	I hear there's a holiday this month called Dark Nebula Day. It sounds a bit scary, doesn't it?	
+HOUSE:02B734	Small talk with Pete: first year	They make the seasons in this system by changing the temperature of the artificial sun.	
+HOUSE:02B798	Small talk with Pete: first year	How was this morning's miso soup? I put some Spud Orb in it!	
+HOUSE:02B7D8	Small talk with Pete: first year	Did you know, Boss? When Holey Spinach first sprouts, its leaves don't have any holes yet!	
+HOUSE:02B838	Small talk with Pete: first year	The Baboos look cold, too. Why walk through the snow every day? They could just stay in bed!	
+HOUSE:02B8A0	Small talk with Pete: first year	Onion Bombs are so hard and heavy that you can use them to weigh down pickles. Pretty clever, huh?	
+HOUSE:02B904	Small talk with Pete: first year	In the faraway system where I was made, it was cold all year round. This brings back memories.	
+HOUSE:02B958	Small talk with Pete: first year	Winter means sitting at the warm kotatsu, doesn't it, Boss? Ahh, so relaxing!	
+HOUSE:02B9A0	Small talk with Pete: first year	The long winter is only half over. Next month is the last month of the year, Boss!	
+HOUSE:02B9F0	Small talk with Pete: first year	How time flies, Boss! The year is almost over. Would you like another cup of tea?	
+HOUSE:02BA50	Small talk with Pete: first year	I hear there are big contests all over the place this month. Let's do our best, too!	
+HOUSE:02BAA8	Small talk with Pete: first year	Boss, I made some hot, sweet amazake. It warms you right up! Not that I can drink it.	
+HOUSE:02BB00	Small talk with Pete: first year	What bitter cold! But there's antifreeze in my joints, so I'm fine. Pretty neat, huh?	
+HOUSE:02BB5C	Small talk with Pete: first year	A lady in the village gave us sweets made of dried Lamp Cucumber. They go very well with tea!	
+HOUSE:02BBBC	Small talk with Pete: first year	I wonder if the guy in glasses is standing in the village square today, too. It must be so cold!	
+HOUSE:02BC14	Small talk with Pete: first year	Boss, aren't you ever going to get married?	
+HOUSE:02BC44	Small talk with Pete: first year	The long winter is almost over. I can't wait for spring!	
+HOUSE:02BC80	Small talk with Pete: first year	On Earth, people used to eat a fruit called a mandarin in winter. They say it doesn't grow in space.	
+HOUSE:02BCD4	Small talk with Pete: first year	A man in town told me that farming is lonely, boring work. But I don't think so at all!	
+HOUSE:02BD30	Small talk with Pete: later years	Happy New Year, Boss! Let's have another good year together!	
+HOUSE:02BD7C	Small talk with Pete: later years	The ice on the river has melted, and I can hear the water from here. Spring is really here!	
+HOUSE:02BDD8	Small talk with Pete: later years	They say Berry Grapes are neither berries nor grapes, but a completely different vegetable!	
+HOUSE:02BE2C	Small talk with Pete: later years	They say the Old Timer in Ten-Gallon Village is a real heartthrob with the ladies over fifty!	
+HOUSE:02BE8C	Small talk with Pete: later years	I can hear little birds singing. Even on a tiny planet like this, there are all kinds of living things.	
+HOUSE:02BEE4	Small talk with Pete: later years	"At the Farm Robot Guild in Ten-Gallon Village, they told me: ""You're doing a great job!"" Heehee!"	
+HOUSE:02BF3C	Small talk with Pete: later years	A girl in town says that if you put a light bulb inside a Clear Cabbage, it makes a beautiful lamp!	
+HOUSE:02BF9C	Small talk with Pete: later years	They say Dr. Corduroy in Pantaloon Town is one of the strangest people in this whole system.	
+HOUSE:02BFEC	Small talk with Pete: later years	The cherry trees are in full bloom! Oh, and I have some sakura mochi. Would you like one?	
+HOUSE:02C044	Small talk with Pete: later years	Phew, let's rest a bit. It's hard work to carry big vegetables home after the harvest.	
+HOUSE:02C094	Small talk with Pete: later years	Summer is here! The song of the cicadas is pouring down on us like a shower.	
+HOUSE:02C0DC	Small talk with Pete: later years	Boss, why don't you go for a swim in the river now and then? I'd short-circuit, though.	
+HOUSE:02C138	Small talk with Pete: later years	Where do the Baboos go when the river washes them away? I wonder if they get home safely...	
+HOUSE:02C198	Small talk with Pete: later years	I bought ice cream in town. The kind with red beans is your favorite, isn't it, Boss?	
+HOUSE:02C1EC	Small talk with Pete: later years	How about some chilled Dome Melon? Oh, and I'll bring you some barley tea!	
+HOUSE:02C22C	Small talk with Pete: later years	Phew, it's nice and cool on the porch. Shall we take a little nap?	
+HOUSE:02C26C	Small talk with Pete: later years	I hear Cannon Peach juice is really delicious!	
+HOUSE:02C2A8	Small talk with Pete: later years	So many mosquitoes get into the house at night now. Let's put up a mosquito net tonight!	
+HOUSE:02C308	Small talk with Pete: later years	You know the old vegetable maniac? He's the president of the Space Vegetable Lovers' Club!	
+HOUSE:02C368	Small talk with Pete: later years	Even your space suit got a tan in this heat, Boss! Let's put some sunscreen on it.	
+HOUSE:02C3D4	Small talk with Pete: later years	They can set the temperature of the artificial sun. So why make it this hot every day...?	
+HOUSE:02C438	Small talk with Pete: later years	They say that eating something hot cools you down in the heat. Shall we have hot pot tonight?	
+HOUSE:02C498	Small talk with Pete: later years	Have you seen the river near our house? It's full of little fish. I wonder what they're called?	
+HOUSE:02C4FC	Small talk with Pete: later years	They say Perky Parsley got its name because its funny shape perks you up when you look at it!	
+HOUSE:02C558	Small talk with Pete: later years	Do I look like a Baboobaboo? Someone in town told me so... Gasp! I'm shocked!	
+HOUSE:02C5B8	Small talk with Pete: later years	The Horror Scarecrow is scary, isn't it? I don't like ghosts at all.	
+HOUSE:02C5F8	Small talk with Pete: later years	The other day I got caught in a Spinner U on my way to the field, and I just couldn't get there!	
+HOUSE:02C658	Small talk with Pete: later years	I pickled the red leaves from the garden together with Star Turnips. Look, red pickled turnips!	
+HOUSE:02C6B0	Small talk with Pete: later years	Planet Exploration Day celebrates the day when people first explored Planet Sombrero.	
+HOUSE:02C70C	Small talk with Pete: later years	Somewhere in the universe, there's a female robot of the same type as me. I'd love to meet her!	
+HOUSE:02C768	Small talk with Pete: later years	We've been so busy lately that my body has gotten a little dirty. I must polish it tonight!	
+HOUSE:02C7C0	Small talk with Pete: later years	Watch out for the pits when you go to the field, Boss. Once you fall in, it's hard to get out!	
+HOUSE:02C828	Small talk with Pete: later years	How time flies, Boss! It's the end of the year again. Would you like another cup of tea?	

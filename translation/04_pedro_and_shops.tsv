@@ -1,0 +1,76 @@
+﻿Key	Part	English	Note
+MENU:009BFC	Pedro in January	Well, well, a brand-new customer! I am Pedro, at your service!	
+MENU:009B9C	Pedro in January	"Call for me any time! In my pride and joy, the shuttle ""Peddler"", I shall be here in the blink of an eye!"	
+MENU:009B44	Pedro in January	"Always handy, always speedy: ""Pedro the Swift"", they call me! Come, come, buy my precious seeds!"	
+MENU:009CE8	Pedro in January	"Hmm, a monster at your house, you say? And ""Baboo"" is its name? Why, this is a grave matter indeed!"	
+MENU:009C94	Pedro in January	Baboos wreck the fields on every planet around here. They are the sworn enemy of all farmers!	
+MENU:009DEC	Pedro in January	Baboos wreck the fields on every planet around here. A dreadful nuisance to all farmers, indeed!	
+MENU:009D9C	Pedro in January	But do not fear! Pedro's shop has a fine selection of traps as well!	
+MENU:009D48	Pedro in January	The scarecrow! The Jump Pad! And the Spinner! Each of them is worth a thousand warriors!	
+MENU:009C40	Pedro in January	Do wait until tomorrow morning! I shall fly across the universe at once to gather some traps!	
+MENU:009E9C	Pedro in January	...You have all of them already, you say? Oh, do forgive me! How very embarrassing for Pedro!	
+MENU:009E48	Pedro in January	But when it comes to traps, dear customer, one can never have too many!	
+MENU:009F00	Pedro in January	Well, well, dear customer! The traps I promised have arrived!	
+MENU:009F38	Pedro in January	Should you wish to know more about them, do have a talk with me.	
+MENU:009F7C	Pedro in January	To begin with, today's new trap. Behold, the {3}Sticky Trap{1}!	
+MENU:009FBC	Pedro in January	New goods arrive on Sundays, so do call for me every Monday morning!	
+MENU:005494	Pedro in January: talk	First things first: buy seeds, grow them in your field, and sell the vegetables!	
+MENU:00545C	Pedro in January: talk	Do that again and again, and your money and seeds are sure to grow!	
+MENU:0054D0	Pedro in January: talk	There are people out there who forget to sell their vegetables and end up poor, you know.	
+MENU:005510	Pedro in January: talk	Once you harvest your vegetables, the wise thing is to sell them here right away!	
+MENU:00554C	Pedro in January: talk	AstroNet is brimming with useful information. A wise farmer checks it often!	
+MENU:0055A0	Pedro in January: talk	A fine spring day, and all is well with the world! Your life as a farmer is off to a good start, I see.	
+MENU:005600	Pedro in January: talk	My, my, I do apologize! By tomorrow morning, I shall have splendid traps in stock!	
+MAIN:003D60	Item lists	All traps	
+MAIN:003D84	Item lists	All seeds	
+MAIN:003D6C	Item lists	Stored seeds	
+MAIN:003D78	Item lists	Stored crops	
+MAIN:004210	Item lists	traps	"goes into ""You're out of %s."" and ""Sell all %s in storage"""
+MAIN:004220	Item lists	stored items	"goes into ""You're out of %s."" and ""Sell all %s in storage"""
+MAIN:004288	Item lists	You don't have any items.	
+MAIN:00424C	Item lists	You're out of %s.	
+MAIN:004034	Item lists	seeds	"goes into ""You're out of %s."" and ""Sell all %s in storage"""
+MAIN:003D24	Item lists	crops	"goes into ""You're out of %s."" and ""Sell all %s in storage""; also the heading of the crop list"
+MAIN:003F2C	Shops	{3}%s{1} x{3}%d{1}\nThat makes {3}%d zeny{1}.\n	
+MAIN:003EA0	Shops	To buy {3}%s{1}, you need {3}%d{1} more zeny.	
+MAIN:003E88	Shops	You can't carry any more money.	
+MAIN:003F54	Shops	You can't carry more than 99 of the same trap.	
+MAIN:003F84	Shops	You can't carry more than 99 of the same seed.	
+MAIN:003FB0	Shops	You can't carry more than 99 kinds of seeds.	
+MAIN:003DB4	Shops	You have too many kinds of seeds. No new seeds could be added.	
+MAIN:0042C0	Shops	There's nothing for sale yet.	
+MAIN:0042A0	Shops	You don't have anything to sell.	
+MAIN:003FD8	Shops	Selling {3}all your crops{1}\nwill bring {3}%d zeny{1}.	
+MAIN:004038	Shops	seeds and crops	
+MAIN:004044	Shops	Sell {3}all %s in storage{1}\nfor {3}%d zeny{1}?	
+MAIN:004008	Shops	You have too much money to sell anything from storage.	
+MAIN:003EF8	Shops	I'll trade you {3}%s{1} x{3}%d{1}\nfor Baboo feathers: {3}%d{1}.\n	owner of the Futon Shop
+MAIN:003ECC	Shops	To buy {3}%s{1}, you need more feathers: {2}%d{1}.	
+MAIN:0042F8	Shops	Hand over {3}%s{1}?	
+MAIN:0042DC	Shops	You don't have any seeds to trade.	
+MAIN:003DEC	Shops	You have no room for more seeds, so you can't trade.	
+MAIN:003E10	Storage	From {5}%s{1}\nto {5}%s{1}:\n{3}%s{1}\nMove {4}%d{1}?\n	
+MAIN:0040CC	Storage	Put {3}%s{1}\n(x{4}%d{1}) into storage?	
+MAIN:004100	Storage	{3}%s{1}\n(x{4}%d{1}) is now in storage.	
+MAIN:004074	Storage	Take {3}%s{1}\n(x{4}%d{1}) out of storage?	
+MAIN:0040A8	Storage	{3}%s{1}\n(x{4}%d{1}) is out of storage now.	
+MAIN:004140	Field and contest messages	There isn't enough power to place this.	
+MAIN:004160	Field and contest messages	You can't plant a Booster Seed.	
+MAIN:00417C	Field and contest messages	You can't plant this seed in the current season.	
+MAIN:004264	Field and contest messages	You don't have any crops you can enter.	
+MAIN:0041A0	Field and contest messages	Enter {4}%s{1}\nin the contest?	
+MAIN:0041D4	Field and contest messages	This doesn't meet the contest's conditions. Is that all right?	
+MAIN:003C38	Space Bus	The bus should start coming here every Sunday. I've sent in our application, so it won't be long!	
+MAIN:003C98	Space Bus	Home	
+MAIN:003CA4	Space Bus	Please choose where to go.	
+MAIN:003CC0	Space Bus	Take the Space Bus to {4}%s{1}?	
+MAIN:003CE4	Space Bus	Take the Space Bus home?	at most 30 letters
+MAIN:003D04	Space Bus	Keep choosing a bus?	
+BASE:0000C8	Item lists: groups of traps	Weird Ray	
+BASE:0000DC	Item lists: groups of traps	Cage	
+BASE:0000E4	Item lists: groups of traps	Scarecrow	
+BASE:0000EC	Item lists: groups of traps	Bait	
+BASE:000164	Item lists: groups of traps	Spinner	
+BASE:00017C	Item lists: groups of traps	Fan	
+BASE:000184	Item lists: groups of traps	Wall	
+BASE:00019C	Item lists: groups of traps	Pit	

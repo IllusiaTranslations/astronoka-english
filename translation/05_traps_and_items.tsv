@@ -1,0 +1,110 @@
+﻿Key	Part	English	Note
+MAIN:003AE4	Trap help	[Shallow Pit]{>170}Power cost: 65\nDrops a Baboo into a hole and traps it there. Drains a lot of stamina.\nIt's hardly deep at all, so Baboos with strong legs, light bodies or wings easily jump out.\nYou can only use it once: after it goes off, it's gone the next day.\n	
+MAIN:0039A8	Trap help	[Deep Pit]{>170}Power cost: 100\nDrops a Baboo into a hole and traps it there. Drains a lot of stamina.\nIt's quite deep, but Baboos with strong legs, light bodies or wings sometimes manage to jump out.\nYou can only use it once: after it goes off, it's gone the next day.\n	
+MAIN:003888	Trap help	[Hell Pit]{>170}Power cost: 150\nDrops a Baboo into a hole and traps it there. Drains a lot of stamina.\nIt's a fearsome trap, so deep that it might lead all the way to hell. They say hardly any Baboo can get out.\nYou can only use it once: after it goes off, it's gone the next day.\n	
+MAIN:0036FC	Trap help	[Covered Pit]{>170}Power cost: 150\nDrops a Baboo into a hole and traps it there. Drains a lot of stamina.\nA cover hides it, so Baboos don't notice it and won't walk around it. But light Baboos can walk right over the cover.\nIt isn't very deep, so some Baboos may jump out.\nYou can only use it once: after it goes off, it's gone the next day.\n	
+MAIN:003588	Trap help	[Deep Covered Pit]{>170}Power cost: 150\nDrops a Baboo into a hole and traps it there. Drains a lot of stamina.\nA cover hides it, so Baboos don't notice it and won't walk around it. But light Baboos can walk right over the cover.\nIt's nice and deep, too: the best pit of all!\nYou can only use it once: after it goes off, it's gone the next day.\n	
+MAIN:0028E0	Trap help	[Plain Wall]{>170}Power cost: 65\nIt's a wall. It doesn't do anything special, but it's handy as an obstacle.\nIt's neither strong nor high, so Baboos may well break it, jump over it or push it away.\n	
+MAIN:00282C	Trap help	[High Wall]{>170}Power cost: 100\nIt's a wall. It doesn't do anything special, but it's handy as an obstacle.\nIt's only fairly strong, but it's quite high, so it's hard to jump over.\n	
+MAIN:0027AC	Trap help	[Iron Wall]{>170}Power cost: 150\nA wall made of iron, with splendid strength. It's quite high, too. An excellent obstacle that's hard to get past.\n	
+MAIN:0026E8	Trap help	[Wonderful Wall]{>170}Power cost: 200\nThe strongest and highest wall of all.\nIt's made of crystal from Neptune, which is said to hold mysterious powers. But a wall is a wall, so those powers go to waste.\n	
+MAIN:003410	Trap help	[2-Tile Fan]{>170}Power cost: 100\nMakes a wind that blows a Baboo 2 tiles back. Drains a little stamina. It's an expensive trap.\nIt goes off by itself when a Baboo comes in front of it, but not from the side, so mind which way it faces.\nThe wind is weak, so heavy Baboos or ones that stand up to wind may not budge.\nIt isn't sturdy, so a good whack means trouble.\n	
+MAIN:0032A0	Trap help	[Deluxe 2-Tile Fan]{>170}Power cost: 200\nMakes a wind that blows a Baboo 2 tiles back. Drains a little stamina. It's an expensive trap.\nIt goes off by itself when a Baboo comes in front of it, but not from the side, so mind which way it faces.\nThe wind is quite strong, and the fan is heavy, so it's hard to push away.\nIt isn't sturdy, so a good whack means trouble.\n	
+MAIN:003138	Trap help	[3-Tile Fan]{>170}Power cost: 150\nMakes a wind that blows a Baboo 3 tiles back. Drains a little stamina. It's an expensive trap.\nIt goes off by itself when a Baboo comes in front of it, but not from the side, so mind which way it faces.\nThe wind is strong, but the fan is a bit light, so it's easy to push away.\nIt isn't sturdy, so a good whack means trouble.\n	
+MAIN:002FD8	Trap help	[Deluxe 3-Tile Fan]{>170}Power cost: 200\nMakes a wind that blows a Baboo 3 tiles back. Drains a little stamina. It's an expensive trap.\nIt goes off by itself when a Baboo comes in front of it, but not from the side, so mind which way it faces.\nIt's the heaviest fan, and it has the strongest wind.\nIt isn't sturdy, so a good whack means trouble.\n	
+MAIN:002E54	Trap help	[Basic Bait]{>170}Power cost: 65\nFake bait with a smell that lures Baboos off their course. A Baboo that falls for it heads straight for it.\nIt also makes Baboos a little easier to trap. Some even nibble at it until they're full, and go home.\nIt works on Baboos within 2 tiles in all four directions.\nThe smell is weak, so not many Baboos seem to fall for it.\n	
+MAIN:002CCC	Trap help	[Quality Bait]{>170}Power cost: 100\nFake bait with a smell that lures Baboos off their course. A Baboo that falls for it heads straight for it.\nIt also makes Baboos a little easier to trap. Some even nibble at it until they're full, and go home.\nIt works on Baboos within 2 tiles in all four directions.\nIt's better than Basic Bait, but the smell is still rather weak.\n	
+MAIN:002B38	Trap help	[Strong Bait]{>170}Power cost: 150\nFake bait with a smell that lures Baboos off their course. A Baboo that falls for it heads straight for it.\nIt also makes Baboos a little easier to trap. Some even nibble at it until they're full, and go home.\nIt works on Baboos within 3 tiles in all four directions.\nThe smell is very strong and works on most Baboos.\n	
+MAIN:0029A8	Trap help	[Ultimate Bait]{>170}Power cost: 200\nFake bait with a smell that lures Baboos off their course. A Baboo that falls for it heads straight for it.\nIt also makes Baboos a little easier to trap. Some even nibble at it until they're full, and go home.\nIt works on Baboos within 3 tiles in all four directions.\nHardly any Baboo can resist this smell.\n	
+MAIN:002560	Trap help	[Jump Pad]{>170}Power cost: 100\nSends a Baboo flying to the next tile diagonally. Drains a little stamina.\nIt goes off when a Baboo steps on it. Turn it to change where the Baboo lands.\nIt doesn't work well on heavy Baboos or ones that resist jumping.\nIf it fails to make a Baboo jump, it breaks.\n	
+MAIN:0023D0	Trap help	[Power Jump Pad]{>170}Power cost: 100\nSends a Baboo flying to the next tile diagonally. Drains a little stamina.\nIt goes off when a Baboo steps on it. Turn it to change where the Baboo lands.\nThe spring is strong, so it even works on heavy Baboos and ones that resist jumping.\nIf it fails to make a Baboo jump, it breaks.\n	
+MAIN:00223C	Trap help	[Knight Jump Pad]{>170}Power cost: 150\nSends a Baboo flying to a tile 2 ahead and 1 to the side, like a knight in chess. Drains a little stamina.\nIt goes off when a Baboo steps on it. Turn it to change where the Baboo lands.\nIt doesn't work well on heavy Baboos or ones that resist jumping.\nIf it fails to make a Baboo jump, it breaks.\n	
+MAIN:0020A8	Trap help	[Power Knight Pad]{>170}Power cost: 150\nSends a Baboo flying to a tile 2 ahead and 1 to the side, like a knight in chess. Drains a little stamina.\nIt goes off when a Baboo steps on it. Turn it to change where the Baboo lands.\nThe spring is strong, so it even works on heavy Baboos and ones that resist jumping.\nIf it fails to make a Baboo jump, it breaks.\n	
+MAIN:001F1C	Trap help	[Spinner R]{>170}Power cost: 65\nSpins a Baboo around and confuses it. A confused Baboo nearly always turns right, but not every time, so be careful. Drains a fair bit of stamina.\nIt goes off when a Baboo steps on it.\nIt may not work on heavy Baboos or ones that don't get dizzy.\nIf it fails to spin a Baboo, it breaks.\n	
+MAIN:001D90	Trap help	[Spinner L]{>170}Power cost: 65\nSpins a Baboo around and confuses it. A confused Baboo nearly always turns left, but not every time, so be careful. Drains a fair bit of stamina.\nIt goes off when a Baboo steps on it.\nIt may not work on heavy Baboos or ones that don't get dizzy.\nIf it fails to spin a Baboo, it breaks.\n	
+MAIN:001C04	Trap help	[Spinner U]{>170}Power cost: 65\nSpins a Baboo around and confuses it. A confused Baboo nearly always goes back the way it came, but not every time, so be careful. Drains a fair bit of stamina.\nIt goes off when a Baboo steps on it.\nIt may not work on heavy Baboos or ones that don't get dizzy.\nIf it fails to spin a Baboo, it breaks.\n	
+MAIN:001A70	Trap help	[Hyper Spinner R]{>170}Power cost: 120\nSpins a Baboo around and confuses it. A confused Baboo nearly always turns right, but not every time, so be careful. Drains a fair bit of stamina.\nIt goes off when a Baboo steps on it.\nIt spins so hard that it should work on most Baboos.\nIf it fails to spin a Baboo, it breaks.\n	
+MAIN:0018DC	Trap help	[Hyper Spinner L]{>170}Power cost: 120\nSpins a Baboo around and confuses it. A confused Baboo nearly always turns left, but not every time, so be careful. Drains a fair bit of stamina.\nIt goes off when a Baboo steps on it.\nIt spins so hard that it should work on most Baboos.\nIf it fails to spin a Baboo, it breaks.\n	
+MAIN:001764	Trap help	[Congratulator]{>170}Power cost: 200\nShowers a passing Baboo with confetti and warmly congratulates it.\nIt gives the Baboo a little stamina, but the Baboo is so overjoyed that it drops its guard and even walks up to traps it hates.\nIt goes off when a Baboo comes in front of it, so mind which way it faces.\nOn a coolheaded Baboo it has no effect at all. Then it's just a very silly machine.\n	
+MAIN:0015F4	Trap help	[Cold Water Splasher]{>170}Power cost: 200\nSplashes a Baboo with cold water. Drains quite a lot of stamina.\nIt also dampens the Baboo's motivation, so it goes home sooner.\nIt goes off when a Baboo in front of it tries to punch, kick, bite or push it, so mind which way it faces.\nSome Baboos don't mind the cold, so it doesn't always work.\n	
+MAIN:001470	Trap help	[Icy Water Splasher]{>170}Power cost: 250\nSplashes a Baboo with icy water. Drains quite a lot of stamina.\nIt also dampens the Baboo's motivation, so it goes home sooner.\nIt goes off when a Baboo in front of it tries to punch, kick, bite or push it, so mind which way it faces.\nThe bucket has its own cooler, so the water is really cold. Hardly any Baboo can shrug that off.\n	
+MAIN:001304	Trap help	[Punching Machine]{>170}Power cost: 200\nTreats a Baboo to a mighty punch. What a dashing trap! It knocks the stamina right out of the Baboo: one hit can settle it.\nIt goes off when a Baboo in front of it tries to punch, kick, bite or push it, so mind which way it faces.\nSome Baboos can take a beating, though, so it doesn't always work.\n	
+MAIN:001190	Trap help	[Killer Punch Machine]{>170}Power cost: 250\nTreats a Baboo to an unbelievably mighty punch. What a super dashing trap! It knocks the stamina right out of the Baboo.\nIt goes off when a Baboo tries to punch, kick, bite or push it. It works from every side, so it doesn't matter which way it faces.\nThe punch is so fierce that hardly any Baboo can take it.\n	
+MAIN:001030	Trap help	[Zap Machine]{>170}Power cost: 200\nGives a Baboo a light electric shock. Drains a lot of stamina.\nIt also weakens the Baboo's physical abilities a little.\nIt goes off when a Baboo in front of it tries to punch, kick, bite or push it, so mind which way it faces.\nIt has no effect at all on Baboos that resist electricity.\n	
+MAIN:000EC8	Trap help	[Special Zap Machine]{>170}Power cost: 250\nGives a Baboo a light electric shock. Drains a lot of stamina.\nIt also weakens the Baboo's physical abilities a little.\nIt goes off when a Baboo tries to punch, kick, bite or push it. It works from every side, so it doesn't matter which way it faces.\nIt seems to work even on Baboos that resist electricity.\n	
+MAIN:000DA8	Trap help	[Balloon Giver]{>170}Power cost: 200\nSecretly ties a balloon to the head of a passing Baboo.\nIt doesn't drain any stamina, but it makes the Baboo lighter for a while.\nIt goes off when a Baboo comes in front of it, so mind which way it faces.\nOn some Baboos, the balloon won't stick.\n	
+MAIN:000C8C	Trap help	[Rice Bale Giver]{>170}Power cost: 200\nSecretly puts a present on the head of a passing Baboo: a bale of rice!\nIt doesn't drain any stamina, but it makes the Baboo heavier for a while.\nIt goes off when a Baboo comes in front of it, so mind which way it faces.\nOn some Baboos, the bale won't stay on.\n	
+MAIN:000B14	Trap help	[Pete Scarecrow]{>170}Power cost: 100\nA scarecrow that looks like me. It scares Baboos off their course and drains some stamina.\nIt works when a Baboo comes within a certain range. The frightened Baboo runs for its life to get out of there.\nBut since it looks like me, not many Baboos seem to be afraid of it...\nIt isn't sturdy, so it breaks very easily.\n	
+MAIN:00099C	Trap help	[Horror Scarecrow]{>170}Power cost: 150\nA scarecrow in the shape of a ghost. It scares Baboos off their course and drains some stamina.\nIt works when a Baboo comes within a certain range. The frightened Baboo runs for its life to get out of there.\nEven Baboos seem to be afraid of ghosts, so it works quite well.\nIt isn't sturdy, so it breaks very easily.\n	
+MAIN:000818	Trap help	[Danger Siren]{>170}Power cost: 200\nA siren that makes a terrible noise. It scares Baboos off their course and drains some stamina.\nIt works when a Baboo comes within a certain range. The frightened Baboo runs for its life to get out of there.\nIt must be the noise Baboos hate the most: hardly any of them can stand it.\nIt's sturdy, so it doesn't break easily.\n	
+MAIN:0006E0	Trap help	[Capture Basket]{>170}Power cost: 150\nDrops a bamboo basket over a Baboo and catches it. It doesn't drain any stamina.\nIt goes off when a Baboo walks under it.\nIt's only a basket, so a Baboo with a bit of strength can break it and escape.\nYou can only use it once: after it goes off, it's gone the next day.\n	
+MAIN:000598	Trap help	[Astro Bubbler]{>170}Power cost: 200\nA high-tech trap that makes a special bubble and catches the Baboo inside. It doesn't drain any stamina.\nIt goes off when a Baboo steps on it.\nThe bubble is much stronger than a basket, but a strong Baboo can still escape.\nYou can only use it once: after it goes off, it's gone the next day.\n	
+MAIN:000428	Trap help	[Big Cage]{>170}Power cost: 250\nDrops a big cage on a Baboo and catches it. Now that's what I call a trap! It doesn't drain any stamina.\nIt goes off when a Baboo is right under it.\nIt takes up 3 x 3 tiles, and you can't place other traps there.\nIt's the strongest of all the cages.\nYou can only use it once: after it goes off, it's gone the next day.\n	
+MAIN:0002BC	Trap help	[Sticky Trap]{>170}Power cost: 65\nA sticky board on the ground that holds a Baboo in place for a few seconds. It drains a tiny bit of stamina, but mostly it buys time.\nIt goes off when a Baboo steps on it.\nSadly, Baboos with strong legs or ones that don't stick just walk on as if nothing happened.\nYou can only use it once: after it goes off, it's gone the next day.\n	
+MAIN:000174	Trap help	[Magic Hand]{>170}Power cost: 200\nA rubber hand that grabs a Baboo and holds it in place for a few seconds. It drains a tiny bit of stamina, but mostly it buys time.\nIt goes off when a Baboo steps on it.\nIt's stronger than the Sticky Trap and works on most Baboos.\nYou can only use it once: after it goes off, it's gone the next day.\n	
+MAIN:000004	Trap help	[Weird Ray Machine]{>170}Power cost: 200\nA weird object floating in the air that shines a weird ray on passing Baboos.\nIt gives the Baboo a lot of stamina, but its weird power makes the Baboo less resistant to all kinds of traps.\nIt goes off when a Baboo comes under it.\nIt works in almost any situation, but very rarely a Baboo isn't affected, so be careful.\n	
+MAIN:005234	Item page: quality of a seed or crop	In the whole wide universe, there can't be a better vegetable. We've finally done it!	
+MAIN:005280	Item page: quality of a seed or crop	This belongs to the realm of the gods. Just looking at it moves me to tears...	
+MAIN:0052C8	Item page: quality of a seed or crop	I-I've never seen such a wonderful vegetable! It's an edible work of art!	
+MAIN:005314	Item page: quality of a seed or crop	Wow, it's so splendid that I'd like to put it on display at home!	
+MAIN:005350	Item page: quality of a seed or crop	It's a really wonderful vegetable. You don't often see such quality.	
+MAIN:005394	Item page: quality of a seed or crop	The quality is quite something. You can sell this with confidence.	
+MAIN:0053D4	Item page: quality of a seed or crop	It turned out rather well. It can hold its own on the market.	
+MAIN:005414	Item page: quality of a seed or crop	The quality is neither good nor bad, just a little above average.	
+MAIN:005454	Item page: quality of a seed or crop	The quality is a bit lacking. We need to improve it by crossbreeding.	
+MAIN:00549C	Item page: quality of a seed or crop	The quality isn't very good. You could sell it, but only just.	
+MAIN:0054E4	Item page: quality of a seed or crop	Hmm, the quality is too poor. It's hardly worth anything.	
+MAIN:005524	Item page: quality of a seed or crop	It's worse than poor: it's starting to be worth something as a poison!	
+MAIN:00556C	Item page: quality of a seed or crop	It's an extremely dangerous vegetable that must never be eaten.	
+MAIN:0055A4	Item page: quality of a seed or crop	We've made something terrifying... It's dangerous even to touch it.	
+MAIN:0055EC	Item page: quality of a seed or crop	Ugh... This is a demon in the shape of a vegetable...	
+MAIN:005624	Item page: quality of a seed or crop	Aah... In the whole wide galaxy, there's no vegetable more evil than this...	
+MAIN:025538	Item page: quality of a seed or crop	A Baboo nibbled on this vegetable, so it's worth less now. What a pity...	
+MAIN:0057F8	Item page: how the crop is growing	It's only just been planted. It hasn't sprouted yet.	
+MAIN:0057B8	Item page: how the crop is growing	It has just sprouted. How cute! I hope it grows up safe and sound.	
+MAIN:005780	Item page: how the crop is growing	It has only just started growing. It's not fit to eat yet.	
+MAIN:005740	Item page: how the crop is growing	You can harvest and sell it, but it won't give any seeds yet.	
+MAIN:005700	Item page: how the crop is growing	You can already harvest and sell it, but it will only give 1 seed.	
+MAIN:0056CC	Item page: how the crop is growing	You can harvest and sell it now. It will give 2 seeds.	
+MAIN:005698	Item page: how the crop is growing	It's fully ripe now. If you want to harvest it, now is the time!	
+MAIN:025578	Item page: how the crop is growing	You can harvest and sell it, but you'd better give up on the seeds.	
+MAIN:005670	Item page: how the crop is growing	Sadly, it has already withered...	
+MAIN:0058A4	Item page: how the crop is growing	Days left until it's fully ripe with 3 seeds: %d	
+MAIN:005910	Item page: how the crop is growing	, 	between two traits, exactly 2 letters
+MAIN:005914	Item page: how the crop is growing	: that's what this crop improves best.\n%s\nDays until it's fully ripe with 3 seeds: %d	one or more traits stand in front: Weight, Size: that's ...
+MAIN:005974	Item page: how the crop is growing	This is a Golden Booster Seed. It only works for crossbreeding, so you can't plant it in the field.	
+MAIN:0059D0	Item page: how the crop is growing	"This is a special seed that improves the trait ""%s"". Its effect is <%+d %s>. It only works for crossbreeding, so you can't plant it in the field."	
+MAIN:0058E0	Item page: labels	{2}By {1}%s{>130}{2}Base price	
+MAIN:0058F4	Item page: labels	{1}%s {2}Mendel {1}%d{>130}{2}Bonus	
+MAIN:00587C	Item page: labels	{2}Growth {1}%s{>130}{2}Price	
+MAIN:005894	Item page: labels	{2}Season {1}%s	
+MAIN:00582C	Item page: labels	{2}Stage {1}%c {2}(day {1}%d{2}){>130}Base price	
+MAIN:00584C	Item page: labels	{2}Stage {1}X{>130}{2}Base price	
+MAIN:005864	Item page: labels	{2}Condition {1}%s{>130}{2}Bonus	
+MAIN:005AB8	Item page: labels	{2}Harvest: {1}stage %c {2}(day {1}%d{2})	
+MAIN:005AD4	Item page: labels	{2}Harvest: {1}stage %c	
+MAIN:005AE0	Item page: labels	{2}Condition {1}%s	
+MAIN:005A50	Item page: labels	{2}Trait{>60}Level{>100}Rank name{>222}Value	
+MAIN:005A74	Item page: labels	%s{>60}%5s{>100}%s	
+MAIN:005A80	Item page: labels	{2}Trait{>60}Genes{>138}Fixed{>222}Value	
+MAIN:005AB0	Item page: labels	{2}Sum	
+MAIN:005128	Item page: labels	Superb	
+MAIN:005134	Item page: labels	Very good	
+MAIN:005140	Item page: labels	Good	
+MAIN:005148	Item page: labels	Normal	
+MAIN:005164	Item page: labels	All	
+MAIN:005178	Item page: labels	Spring	
+MAIN:005174	Item page: labels	Summer	
+MAIN:005170	Item page: labels	Autumn	
+MAIN:00516C	Item page: labels	Winter	
+MAIN:00517C	Item page: labels	None	
+MAIN:005B3C	Item page: labels	Very slow	
+MAIN:005B44	Item page: labels	Slow	
+MAIN:005B4C	Item page: labels	Average	
+MAIN:005B54	Item page: labels	Fast	
+MAIN:005B5C	Item page: labels	Very fast	
+MAIN:005B74	Item page: labels	Family A	
+MAIN:005B6C	Item page: labels	Family B	
+MAIN:005B64	Item page: labels	Family C	
+MAIN:005B7C	Item page: labels	Special	
+BASE:070F2C	Item page: labels	Unknown	grower of shop seeds; stored with the item, at most 12 letters

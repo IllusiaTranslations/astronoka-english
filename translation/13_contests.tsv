@@ -1,0 +1,186 @@
+﻿Key	Part	English	Note
+CITY:00A978	Contest hall: messages	This contest hall is being renovated from top to bottom. It'll be ready next spring!	
+CITY:00A9C8	Contest hall: messages	There are no contests today.	
+CITY:00A9E8	Contest hall: messages	Today's contest is over.	
+CITY:00AA0C	Contest hall: messages	You have no vegetables with you, so you can't enter the contest.	
+CITY:00AA44	Contest hall: messages	This year's {3}%s{1} is over.\n	
+CITY:00AA64	Contest hall: messages	You've already won this contest. You can't enter it again.	
+CITY:0088E4	Contest: judges' comments	Holy cow!	
+CITY:0088F4	Contest: judges' comments	Whoooa!	
+CITY:008904	Contest: judges' comments	Ohh!	
+CITY:008910	Contest: judges' comments	Yes! Yes!	
+CITY:008920	Contest: judges' comments	Yes!	
+CITY:008928	Contest: judges' comments	........	
+CITY:008934	Contest: judges' comments	Hmm...	
+CITY:008940	Contest: judges' comments	Hmph!	
+CITY:008948	Contest: judges' comments	Pah...	
+CITY:008954	Contest: judges' comments	Yuck!	
+CITY:008960	Contest: judges' comments	The best!	
+CITY:008970	Contest: judges' comments	Lovely!	
+CITY:00897C	Contest: judges' comments	Not bad!	
+CITY:00898C	Contest: judges' comments	It's good!	
+CITY:008998	Contest: judges' comments	I'll allow it	
+CITY:0089A8	Contest: judges' comments	Too plain	
+CITY:0089B8	Contest: judges' comments	Not quite	
+CITY:0089C8	Contest: judges' comments	Don't like it	
+CITY:0089D4	Contest: judges' comments	What's this?	
+CITY:0089E4	Contest: judges' comments	Go home.	
+CITY:0089F4	Contest: judges' comments	How moving!	
+CITY:008A00	Contest: judges' comments	Splendid!	
+CITY:008A0C	Contest: judges' comments	Well done!	
+CITY:008A18	Contest: judges' comments	I like it	
+CITY:008A28	Contest: judges' comments	Has potential	
+CITY:008A38	Contest: judges' comments	Average	
+CITY:008A44	Contest: judges' comments	Not enough	
+CITY:008A54	Contest: judges' comments	Oh dear...	
+CITY:008A64	Contest: judges' comments	Seriously?	
+CITY:008A74	Contest: judges' comments	Trash.	
+CITY:008A7C	Contest: judges' comments	Historic!	
+CITY:008A8C	Contest: judges' comments	A classic!	
+CITY:008A98	Contest: judges' comments	Irresistible!	
+CITY:008AA8	Contest: judges' comments	Rather good	
+CITY:008AB8	Contest: judges' comments	Promising	
+CITY:008AC4	Contest: judges' comments	Is that all?	
+CITY:008AD4	Contest: judges' comments	Well, well...	
+CITY:008AE4	Contest: judges' comments	Full of flaws	
+CITY:008AF4	Contest: judges' comments	Hopeless	
+CITY:008B04	Contest: judges' comments	Good grief...	
+CITY:008B14	Contest: judges' comments	Great!	
+CITY:008B20	Contest: judges' comments	Good work!	
+CITY:008B30	Contest: judges' comments	Yes, nice!	
+CITY:008B40	Contest: judges' comments	Working hard	
+CITY:008B50	Contest: judges' comments	Not too bad	
+CITY:008B60	Contest: judges' comments	You tried	
+CITY:008B70	Contest: judges' comments	Not there yet	
+CITY:008B7C	Contest: judges' comments	Train more!	
+CITY:008B8C	Contest: judges' comments	You kidding?	
+CITY:008B98	Contest: judges' comments	Try again!	
+CITY:008BA8	Contest: judges' comments	Incredible!	
+CITY:008BB8	Contest: judges' comments	First-rate	
+CITY:008BC4	Contest: judges' comments	Wonderful!	
+CITY:008BD4	Contest: judges' comments	A whopper!	
+CITY:008BE0	Contest: judges' comments	Looks good	
+CITY:008BF0	Contest: judges' comments	Has talent	
+CITY:008BFC	Contest: judges' comments	It's not bad	
+CITY:008C08	Contest: judges' comments	Ordinary	
+CITY:008C14	Contest: judges' comments	Not so great	
+CITY:008C24	Contest: judges' comments	No talent	
+CITY:008C30	Contest: judges' comments	No good at all	
+CITY:008C40	Contest: judges' comments	No way.	
+CITY:008CE0	Contest: opening	Ladies and gentlemen! The day has finally come to find the greatest grower in the universe!	
+CITY:008C9C	Contest: opening	The vegetable of vegetables, the Astro King, tests all of a farmer's skills! The %s!	
+CITY:008C4C	Contest: opening	The whole universe is watching! Who will win and go down in history? Let the contest begin!	
+CITY:008DA8	Contest: opening	The day has come at last! A vegetable festival of great prestige: the %s!	
+CITY:008D48	Contest: opening	All of them are hand-picked masterpieces. Which vegetable will take the winner's cup?	
+CITY:008E38	Contest: opening	Here we go at last: the %s! A traditional event held only once a year.	
+CITY:008DE8	Contest: opening	Gathered from the neighboring planets, each one as proud as the next. Who will win?	
+CITY:008ED4	Contest: opening	The %s! A high-grade contest where skilled farmers compete!	
+CITY:008E74	Contest: opening	The entries are all top-quality vegetables that make your mouth water! Mmm, I can't wait!	
+CITY:008F74	Contest: opening	Everyone, we're about to begin! The best of Pantaloon Town fight it out: the %s!	
+CITY:008F14	Contest: opening	What a wonderful lineup we have today! It looks like a heated battle! Now, let's start!	
+CITY:009014	Contest: opening	Hello! What nice weather we have again. Everyone's favorite treat on a day off: the %s!	
+CITY:008FC0	Contest: opening	All these vegetables were grown with love and care. Who will take first prize? Let's begin!	
+CITY:009108	Contest: opening	The first big event of the year in Ten-Gallon Village! It's the Rookie Stripe Potato Contest!	
+CITY:0090AC	Contest: opening	All our entrants are excellent rookies! They're nervous, but they face their first contest bravely!	
+CITY:009058	Contest: opening	Who will win for the first time and take a step towards becoming a top farmer? Let's begin!	
+CITY:009150	Contest: opening	Now, who will win? Let the contest begin!	
+CITY:0091C8	Contest: opening of the special contests	Our yearly treat: the Giant Vegetable Contest! Big is beautiful!	
+CITY:00917C	Contest: opening of the special contests	Any kind of vegetable may enter! Besides size, a good pattern counts, too!	
+CITY:009264	Contest: opening of the special contests	The day has come at last: the Health Vegetable Contest! Which one is the healthiest?	
+CITY:009214	Contest: opening of the special contests	Any kind of vegetable may enter! Besides nutrition, it should also be easy to eat!	
+CITY:009314	Contest: opening of the special contests	Here we go at last: the Veggie Value Contest! Any kind of vegetable may enter!	
+CITY:0092B8	Contest: opening of the special contests	Our money-crazed judges simply look for the most expensive vegetable! Now, let's start!	
+CITY:0093B4	Contest: opening of the special contests	The day has come at last! A traditional festival of beauty: the Beauty Vegetable Contest!	
+CITY:009360	Contest: opening of the special contests	Beautiful, cool, enough to make the girls swoon: that's the vegetable that wins! Let's go!	
+CITY:009460	Contest: opening of the special contests	Good evening, everyone. For a richer life with vegetables: the Vegetable Music Contest.	
+CITY:0093FC	Contest: opening of the special contests	The only condition: it must be from Family C. Which vegetable will play the most moving music?	
+CITY:009544	Contest: opening of the special contests	Fuhahahahaha! You lost souls who wander through hell in search of the most terrible vegetable!	
+CITY:0094E8	Contest: opening of the special contests	Tonight, we choose the vegetable that takes the throne as the cursed, bloodstained king of darkness!	
+CITY:0094B4	Contest: opening of the special contests	Now, tremble with fear! The Worst Vegetable Contest!	
+CITY:009640	Contest: opening of the special contests	The day of the legendary contest has come, said to be the hardest of them all!	
+CITY:0095D8	Contest: opening of the special contests	Can any vegetable meet all 9 conditions set by our judges? Any kind may enter!	
+CITY:0095A0	Contest: opening of the special contests	Three heroes face this great challenge! Now, let the contest begin!	
+CITY:0097A8	Contest: opening of the special contests	They were so close to becoming fine vegetables. Then a Baboo bit them, and they were called failures...	
+CITY:00974C	Contest: opening of the special contests	But now these brokenhearted vegetables have their moment to shine! The Damaged Contest!	
+CITY:0096E4	Contest: opening of the special contests	Which damaged vegetable is the finest? It does feel a bit pointless, but never mind that...	
+CITY:0096A8	Contest: opening of the special contests	Let's give it all we've got! Come on, let's start!	
+CITY:009924	Contest: opening of the special contests	The day has come after all! A special event at the Astrodome: the Special P Crop Contest!	
+CITY:0098C0	Contest: opening of the special contests	The lost contest has returned! The legend, the most difficult one, the ultimate weapon of contests!	
+CITY:00985C	Contest: opening of the special contests	"Only ""P crops"" may enter: pure vegetables, bred without Booster Seeds! And the judging is brutal!"	
+CITY:009808	Contest: opening of the special contests	To be honest, I'd like to praise them just for entering! Now, let's begin at last!	
+CITY:0099D0	Contest: entrants	First up is our first entrant:\n%s!\n%s	
+CITY:0099AC	Contest: entrants	Next up is our second entrant:\n%s!\n%s	
+CITY:009984	Contest: entrants	And now, the last one:\n%s!\n%s	
+CITY:00A45C	Contest: one line about each entrant	Soon to be the father of a child!	
+CITY:00A47C	Contest: one line about each entrant	Said to be the genius of the century!	
+CITY:00A4A0	Contest: one line about each entrant	The super elite of farming!	
+CITY:00A4BC	Contest: one line about each entrant	A hard worker, better every time!	
+CITY:00A4DC	Contest: one line about each entrant	A rising star, growing stronger fast!	
+CITY:00A500	Contest: one line about each entrant	A cute face, but serious skills!	
+CITY:00A518	Contest: one line about each entrant	Feared as a farming genius!	
+CITY:00A53C	Contest: one line about each entrant	The legendary superstar is here!	
+CITY:00A560	Contest: one line about each entrant	A farmer shrouded in mystery!	
+CITY:00A580	Contest: one line about each entrant	Grows vegetables of rare beauty!	
+CITY:00A5A4	Contest: one line about each entrant	An assassin from the dark side!	
+CITY:00A5C8	Contest: one line about each entrant	Nobody has ever seen that face!	
+CITY:00A5E8	Contest: one line about each entrant	Pure sexy dynamite!	
+CITY:00A608	Contest: one line about each entrant	Happily married since this spring!	
+CITY:00A62C	Contest: one line about each entrant	Unbeatable when it comes to pumpkins!	
+CITY:00A64C	Contest: one line about each entrant	Famous for great technique!	
+CITY:00A668	Contest: one line about each entrant	"Known as ""Gen the Sower""!"	
+CITY:00A68C	Contest: one line about each entrant	Aims to unite science and farming!	
+CITY:00A6AC	Contest: one line about each entrant	"Nickname: ""Demon of Crossbreeding""!"	
+CITY:00A6CC	Contest: one line about each entrant	The prince of splendid crossbreeding!	
+CITY:00A6EC	Contest: one line about each entrant	Known for solid crossbreeding!	
+CITY:00A710	Contest: one line about each entrant	Lives to grow big vegetables!	
+CITY:00A730	Contest: one line about each entrant	The veil is finally lifted!	
+CITY:00A750	Contest: one line about each entrant	The handsome darling of the village!	
+CITY:00A770	Contest: one line about each entrant	A rookie with a bright future!	
+CITY:00A78C	Contest: one line about each entrant	A youngster full of drive!	
+CITY:00A7A8	Contest: one line about each entrant	Nobody has more guts and grit!	
+CITY:00A7C8	Contest: one line about each entrant	A talented rookie with high hopes!	
+CITY:00A7EC	Contest: one line about each entrant	An unknown rookie! How will it go?	
+CITY:00A810	Contest: one line about each entrant	A hopeful, quickly making a name!	
+CITY:00A834	Contest: one line about each entrant	A real talent, known to insiders!	
+CITY:00A84C	Contest: one line about each entrant	A proven hero of many battles!	
+CITY:00A86C	Contest: one line about each entrant	Famous for wonderful vegetables!	
+CITY:00A890	Contest: one line about each entrant	Now one of Knickerbocker's best!	
+CITY:00A8B0	Contest: one line about each entrant	Can grow any vegetable there is!	
+CITY:00A8D0	Contest: one line about each entrant	Grows vegetables like heirlooms!	
+CITY:00A8F0	Contest: one line about each entrant	Crossbreeding at a galactic level!	
+CITY:00A914	Contest: one line about each entrant	Known to all as the miracle farmer!	
+CITY:00A934	Contest: one line about each entrant	The greatest farmer in the universe!	
+CITY:00A954	Contest: one line about each entrant	Not doing so well lately. And today?	
+CITY:0099F8	Contest: reactions	Ohh, what a surprise! The highest praise in the history of this contest! A historic score!	
+CITY:009A58	Contest: reactions	Ohh, the judges are full of praise! A runaway victory? Our entrant shows who's the best!	
+CITY:009ABC	Contest: reactions	Ohh, a storm of applause! Is the victory as good as certain? Our entrant is celebrating already!	
+CITY:009B14	Contest: reactions	Ohh, that made a very good impression! Our entrant feels it, too: this may well be the winner!	
+CITY:009B70	Contest: reactions	Ohh, that looks like a fairly good result! There might be a chance of winning!	
+CITY:009BC0	Contest: reactions	Ohh, not quite good enough? The judges look rather sour, and our entrant expected more!	
+CITY:009C24	Contest: reactions	Ohh, that looks like quite a harsh result! Our entrant's head is hanging low!	
+CITY:009C74	Contest: reactions	Ohh, a storm of boos from the crowd! That won't do at all. Better luck next time!	
+CITY:00AAA8	Contest: result	All the entries have been judged! And now, the moment we've all been waiting for!	
+CITY:00AAEC	Contest: result	%s:\n%d points!	
+CITY:00AAFC	Contest: result	The winner, with %d points,\nis %s!\nCongratulations!	
+CITY:00AB38	Contest: result	And now, it's time for the photo! Everyone, please gather in front of the stage!	
+CITY:009D24	Contest: result	The winner receives %d zeny and a souvenir. My, what a wonderful victory!	
+CITY:009CD8	Contest: result	See you again on this day next year! Take care, and goodbye!	
+CITY:009D78	Contest: result	The winner receives %d zeny and a souvenir. Goodbye, everyone!	
+CITY:009DC8	Contest: result	The hall here in Pantaloon Town is ringing with warm applause! How happy our winner must be!	
+CITY:009E30	Contest: result	Our winner has shown true skill and is waving to the crowd! Until next year, take care!	
+CITY:009E94	Contest: result	Phew, what a thrilling battle! The winner receives %d zeny and a souvenir.	
+CITY:009EE4	Contest: result	Our winner has shown the whole world what a top-class farmer is! Congratulations!	
+CITY:009F40	Contest: result	Amid thunderous cheers, our winner strikes a victory pose! What a moving moment!	
+CITY:009F94	Contest: result	"""Splendid"" is the only word for this victory! The winner receives %d zeny and a souvenir."	
+CITY:009FE0	Contest: result	This traditional contest moved us deeply once again! Take care, and goodbye!	
+CITY:00A04C	Contest: result	A standing ovation! Here in Sombrero City, the applause for our winner just won't stop!	
+CITY:00A0B4	Contest: result	Phew, what a heated battle! The winner receives %d zeny and a souvenir.	
+CITY:00A104	Contest: result	This battle will go down in history! From the Astrodome, where the crowd is still buzzing, goodbye!	
+CITY:00A160	Contest: result	A legend, a phantom, a sheer cliff, the ultimate torment for farmers: this dreaded contest has been won!	
+CITY:00A1BC	Contest: result	Cheers are shaking the Astrodome! Our winner stands on the stage, deeply moved, and slowly waves!	
+CITY:00A228	Contest: result	Even I, your host, can't stop crying! Congratulations, truly, congratulations!	
+CITY:00A270	Contest: result	The greatest farmer in the universe, the hero of Knickerbocker: %s! Hard work has won the crown!	
+CITY:00A2C8	Contest: result	The hall is in a frenzy! A new hero is born and enters the history of space farming!	
+CITY:00A334	Contest: result	I can't wait for this day next year! The hall is still buzzing, but for now, goodbye!	
+CITY:00A39C	Contest: result	An unbeatable super elite! Will anyone ever defeat this overwhelming genius?	
+CITY:00A400	Contest: result	At the very top, once again, stands the prince of space farming: the millionaire Charles!	

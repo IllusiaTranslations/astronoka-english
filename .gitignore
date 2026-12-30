@@ -1,0 +1,18 @@
+# the game itself and everything made from it: never upload
+Dump/
+Build/
+work/
+Original Files/
+Release/
+reference/
+*.bin
+*.cue
+*.iso
+*.chd
+*.mcd
+*.mcr
+*.xdelta
+*.zip
+
+__pycache__/
+*.pyc

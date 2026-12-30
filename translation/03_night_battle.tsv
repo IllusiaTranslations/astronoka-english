@@ -1,0 +1,73 @@
+﻿Key	Part	English	Note
+BATTLE:0008F0	Night battle: announcement	Today's Baboo:	
+BATTLE:000900	Night battle: announcement	Today's first Baboo:	
+BATTLE:0008D8	Night battle: announcement	Today's second Baboo:	
+BATTLE:0008C0	Night battle: announcement	Today's last Baboo:	
+BATTLE:000918	Night battle: announcement	%s\n%s	
+BATTLE:000288	Night battle: traps	The Spinner worked!\nThe Baboo is confused.	
+BATTLE:000410	Night battle: traps	The Spinner did nothing!\nThe Baboo looks just fine.	
+BATTLE:000444	Night battle: traps	The Jump Pad failed!\nIt doesn't work on this Baboo.	
+BATTLE:000478	Night battle: traps	The fan did nothing!\nThis Baboo stands up to wind.	
+BATTLE:0004A8	Night battle: traps	The pit failed!\nThis Baboo is too light.	
+BATTLE:000238	Night battle: traps	The scarecrow worked!\nThe Baboo is scared.	
+BATTLE:00031C	Night battle: traps	The scarecrow failed!\nThe Baboo saw through it.	
+BATTLE:000260	Night battle: traps	The bait worked!\nThe Baboo has been fooled.	
+BATTLE:000350	Night battle: traps	The bait failed!\nThe Baboo saw through it.	
+BATTLE:0001AC	Night battle: traps	The Baboo is stuck!\nIt can't move.	
+BATTLE:0002EC	Night battle: traps	The Baboo didn't get stuck!\nIts legs were too strong.	
+BATTLE:00017C	Night battle: traps	The Congratulator worked!\nThe Baboo let its guard down.	
+BATTLE:0003E0	Night battle: traps	The Congratulator did nothing!\nThis Baboo keeps its cool.	
+BATTLE:0000F4	Night battle: traps	Cold Water Splasher activated!\nIt did some damage.	
+BATTLE:0000C4	Night battle: traps	The cold water did nothing!\nThis Baboo doesn't mind the cold.	
+BATTLE:000094	Night battle: traps	Punching Machine activated!\nIt did some damage.	
+BATTLE:000034	Night battle: traps	The punch did nothing!\nThis Baboo can take a beating.	
+BATTLE:000068	Night battle: traps	Zap Machine activated!\nIt did some damage.	
+BATTLE:000004	Night battle: traps	The zap did nothing!\nElectricity doesn't bother it.	
+BATTLE:0001D8	Night battle: traps	The Balloon Giver worked!\nThe Baboo got lighter.	
+BATTLE:0003B0	Night battle: traps	The balloon didn't stick!\nThe Baboo noticed it.	
+BATTLE:000208	Night battle: traps	The Rice Bale Giver worked!\nThe Baboo got heavier.	
+BATTLE:000380	Night battle: traps	The rice bale missed!\nThe Baboo noticed it.	
+BATTLE:000148	Night battle: traps	The weird ray worked!\nThe Baboo is acting strange.	
+BATTLE:0002B8	Night battle: traps	The weird ray did nothing!\nIt must be used to weird rays.	
+BATTLE:000770	Night battle: what the Baboo does	The Baboo walks straight on.	
+BATTLE:0008A0	Night battle: what the Baboo does	The Baboo seems to be thinking.	
+BATTLE:000124	Night battle: what the Baboo does	The Baboo touched a trap.	
+BATTLE:00078C	Night battle: what the Baboo does	The Baboo seems to have found something it hates.	
+BATTLE:0007B4	Night battle: what the Baboo does	The Baboo seems to have found something it likes.	
+BATTLE:0007DC	Night battle: what the Baboo does	The Baboo doesn't seem to like this.	
+BATTLE:000800	Night battle: what the Baboo does	This Baboo sure is persistent.	
+BATTLE:000824	Night battle: what the Baboo does	The Baboo seems to be\nlosing its motivation.	
+BATTLE:00087C	Night battle: what the Baboo does	The Baboo seems to be getting tired.	
+BATTLE:000850	Night battle: what the Baboo does	The Baboo is worn out\nand starting to panic.	
+BATTLE:0005B0	Night battle: what the Baboo does	The Baboo tried to go around,\nbut the way is blocked.	
+BATTLE:0005E8	Night battle: what the Baboo does	The Baboo flies!\nIt flew right over!	
+BATTLE:000614	Night battle: what the Baboo does	The Baboo jumps!\nIt jumped right over!	
+BATTLE:0006C8	Night battle: what the Baboo does	The Baboo jumps!\nIt can't get over.	
+BATTLE:00063C	Night battle: what the Baboo does	The Baboo pushes!\nThe trap is moving!	
+BATTLE:0006EC	Night battle: what the Baboo does	The Baboo pushes!\nBut the trap is too heavy.	
+BATTLE:00065C	Night battle: what the Baboo does	The Baboo bites!\nIt broke the trap!	
+BATTLE:000680	Night battle: what the Baboo does	The Baboo kicks!\nIt broke the trap!	
+BATTLE:0006A4	Night battle: what the Baboo does	The Baboo punches!\nIt broke the trap!	
+BATTLE:000710	Night battle: what the Baboo does	The Baboo bites!\nIt can't break the trap.	
+BATTLE:000730	Night battle: what the Baboo does	The Baboo kicks!\nIt can't break the trap.	
+BATTLE:000750	Night battle: what the Baboo does	The Baboo punches!\nIt can't break the trap.	
+BATTLE:0004D8	Night battle: what the Baboo does	The Baboo bites!\nIt escaped!	
+BATTLE:0004FC	Night battle: what the Baboo does	The Baboo kicks!\nIt escaped!	
+BATTLE:000520	Night battle: what the Baboo does	The Baboo punches!\nIt escaped!	
+BATTLE:000544	Night battle: what the Baboo does	The Baboo flies!\nIt escaped!	
+BATTLE:00056C	Night battle: what the Baboo does	The Baboo jumps!\nIt escaped!	
+BATTLE:000590	Night battle: what the Baboo does	The Baboo couldn't escape.	
+BATTLE:00099C	Night battle: end	The Baboo ate its fill\nand went home.	
+BATTLE:0009CC	Night battle: end	There was nothing it wanted to eat,\nso the Baboo slunk off home.	
+BASE:000768	Night battle: end	The Baboo was worn out\nand went home.	
+BASE:000790	Night battle: end	The Baboo lost all its motivation\nand went home.	
+BASE:0007C8	Night battle: end	The Baboo couldn't get past the traps,\nso it gave up and went home.	
+BASE:000804	Night battle: end	The Baboo fell into the river\nand was swept away.	
+BASE:00082C	Night battle: end	The Baboo ate its fill\nand went home.	
+BASE:000854	Night battle: end	The Baboo floated off into the sky\nand drifted away.	
+BASE:0008DC	Night battle: end	You caught the Baboo!	
+BASE:000888	Night battle: end	You caught the Baboo!\nMake it My Baboo? You'll lose\nthe one you have now.	
+BASE:0008F4	Night battle: end	Art Score: %4d\n	
+BASE:000908	Night battle: end	Huh!?\nThe Baboo dropped something!\n\nGot 1 {3}Baboo feather{1}!	
+BASE:0003BC	Night battle: end	On holidays, even Baboos take a day off.	
+BASE:0003DC	Night battle: end	There are no Baboos in sight. It looks like none will raid the field today.	
