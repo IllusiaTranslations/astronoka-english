@@ -106,7 +106,7 @@ CITY:0016B8	Ten-Gallon Village: the Old Timer	And so I have a splendid trap just
 CITY:001714	Ten-Gallon Village: the Old Timer	When a Baboo is so heavy that fans and Jump Pads don't work, that's when you use this trap!	
 CITY:00176C	Ten-Gallon Village: the Old Timer	But this trap is my burning trap spirit in the flesh! So I can't just give it away for free.	
 CITY:0017D0	Ten-Gallon Village: the Old Timer	All right! At a special price, so low it hurts: %d zeny! What do you say?	
-CITY:00182C	Ten-Gallon Village: the Old Timer	Ha! You're as sharp as I thought! A farmer mustn't throw money around. %d zeny, then!	
+CITY:00182C	Ten-Gallon Village: the Old Timer	Ha! You're as sharp as I thought! A farmer can't go throwing money around. %d zeny, then!	
 CITY:0018A0	Ten-Gallon Village: the Old Timer	Eh? No? Oh. Well, never mind, I only found it at the dump anyway...	
 CITY:0018F4	Ten-Gallon Village: the Old Timer	...A-ahem. It's nothing. Let's make it 100 zeny, then. Be a good sport!	
 CITY:001960	Ten-Gallon Village: the Old Timer	You can't carry any more. O heir to my farming spirit, you've got too many traps!	
@@ -137,32 +137,32 @@ CITY:002044	Ten-Gallon Village: farmer	%s? Ah, I've heard the name. But that's a
 CITY:002020	Ten-Gallon Village: farmer	%s? Hmm. Is there anyone by that name?	
 CITY:001FA0	Ten-Gallon Village: farmer	%s? Ah, doing well in Pantaloon Town, too, I hear!	
 CITY:001FD4	Ten-Gallon Village: farmer	Just as I thought! I always knew that one was no ordinary farmer!	
-CITY:0021D0	Ten-Gallon Village: travelling chef	Phew, I've come all this way, and still I can't find quite the right ingredients.	
-CITY:002230	Ten-Gallon Village: travelling chef	"I'm looking for a Spud Orb. And it must have a ""Fun Print"" that brings laughter to the table."	
-CITY:00228C	Ten-Gallon Village: travelling chef	Well? If you bring me the vegetable I want, I shall give you a small token of my thanks...	
-CITY:002300	Ten-Gallon Village: travelling chef	Oh! That's it, the Spud Orb with a Fun Print I've been searching for!	
-CITY:002334	Ten-Gallon Village: travelling chef	I have %d zeny here. Please, won't you let me have it?	
-CITY:002378	Ten-Gallon Village: travelling chef	I see... What a shame... If you change your mind, come back any time.	
-CITY:0023C0	Ten-Gallon Village: travelling chef	Ah, how kind of you! But the truth is, I need one more ingredient...	
-CITY:002408	Ten-Gallon Village: travelling chef	My dish also needs parsley as a garnish. And not just any parsley!	
-CITY:002468	Ten-Gallon Village: travelling chef	What matters here is the weight. It mustn't be too heavy, and it mustn't be too light.	
-CITY:0024A8	Ten-Gallon Village: travelling chef	"A ""Lightish"" Perky Parsley! Without it, my dish will never be complete."	
-CITY:002508	Ten-Gallon Village: travelling chef	Oh! That's it, the Lightish Perky Parsley I've been searching for!	
-CITY:00254C	Ten-Gallon Village: travelling chef	Ah, how kind of you! Now I can cook my... Oh no! I forgot something!	
-CITY:00259C	Ten-Gallon Village: travelling chef	That's right, it slipped my mind: for the sherbet, my dessert, I also need a Dome Melon!	
-CITY:002600	Ten-Gallon Village: travelling chef	And because of the way it's made, a soft melon won't do. It must be almost too hard to bite!	
-CITY:002660	Ten-Gallon Village: travelling chef	"A ""Hard"" Dome Melon! Without it, my menu will remain unfinished forever!"	
-CITY:0026C4	Ten-Gallon Village: travelling chef	Oh! That's it, the Hard Dome Melon I've been searching for!	
-CITY:002704	Ten-Gallon Village: travelling chef	Ah, how kind of you! ...But the truth is, I need just one more... just one more thing.	
-CITY:002758	Ten-Gallon Village: travelling chef	My dish needs just one more ingredient. And that is Vacuum Wakame!	
-CITY:0027A4	Ten-Gallon Village: travelling chef	"And it must have a ""Hypno Print"" that puts everyone who sees it to sleep!"	
-CITY:0027E0	Ten-Gallon Village: travelling chef	A dish eaten as if in a dream is the ultimate dish! And that takes a little hypnosis, no?	
-CITY:002850	Ten-Gallon Village: travelling chef	Oh! That's it, the Vacuum Wakame with a Hypno Print I've been searching for!	
-CITY:002894	Ten-Gallon Village: travelling chef	Ah, how kind of you! Now I have all the ingredients. I can cook the greatest dish of all!	
-CITY:0028DC	Ten-Gallon Village: travelling chef	All I have to do now is wait for a customer who wants to eat it. Hahahaha!	
-CITY:002938	Ten-Gallon Village: travelling chef	Hmm, how strange. I've been waiting here all this time, but no customers have come.	
-CITY:00298C	Ten-Gallon Village: travelling chef	My greatest dish, with a hard melon, sleepy wakame, light parsley and a funny Spud Orb!	
-CITY:0029E4	Ten-Gallon Village: travelling chef	Heeey, anybody! Doesn't anybody want to eat?	
+CITY:0021D0	Ten-Gallon Village: traveling chef	Phew, I've come all this way, and still I can't find quite the right ingredients.	
+CITY:002230	Ten-Gallon Village: traveling chef	"I'm looking for a Spud Orb. And it must have a ""Fun Print"" that brings laughter to the table."	
+CITY:00228C	Ten-Gallon Village: traveling chef	Well? If you bring me the vegetable I want, I shall give you a small token of my thanks...	
+CITY:002300	Ten-Gallon Village: traveling chef	Oh! That's it, the Spud Orb with a Fun Print I've been searching for!	
+CITY:002334	Ten-Gallon Village: traveling chef	I have %d zeny here. Please, won't you let me have it?	
+CITY:002378	Ten-Gallon Village: traveling chef	I see... What a shame... If you change your mind, come back any time.	
+CITY:0023C0	Ten-Gallon Village: traveling chef	Ah, how kind of you! But the truth is, I need one more ingredient...	
+CITY:002408	Ten-Gallon Village: traveling chef	My dish also needs parsley as a garnish. And not just any parsley!	
+CITY:002468	Ten-Gallon Village: traveling chef	What matters here is the weight. It can't be too heavy, and it can't be too light.	
+CITY:0024A8	Ten-Gallon Village: traveling chef	"A ""Lightish"" Perky Parsley! Without it, my dish will never be complete."	
+CITY:002508	Ten-Gallon Village: traveling chef	Oh! That's it, the Lightish Perky Parsley I've been searching for!	
+CITY:00254C	Ten-Gallon Village: traveling chef	Ah, how kind of you! Now I can cook my... Oh no! I forgot something!	
+CITY:00259C	Ten-Gallon Village: traveling chef	That's right, it slipped my mind: for the sherbet, my dessert, I also need a Dome Melon!	
+CITY:002600	Ten-Gallon Village: traveling chef	And because of the way it's made, a soft melon won't do. It must be almost too hard to bite!	
+CITY:002660	Ten-Gallon Village: traveling chef	"A ""Hard"" Dome Melon! Without it, my menu will remain unfinished forever!"	
+CITY:0026C4	Ten-Gallon Village: traveling chef	Oh! That's it, the Hard Dome Melon I've been searching for!	
+CITY:002704	Ten-Gallon Village: traveling chef	Ah, how kind of you! ...But the truth is, I need just one more... just one more thing.	
+CITY:002758	Ten-Gallon Village: traveling chef	My dish needs just one more ingredient. And that is Vacuum Wakame!	
+CITY:0027A4	Ten-Gallon Village: traveling chef	"And it must have a ""Hypno Print"" that puts everyone who sees it to sleep!"	
+CITY:0027E0	Ten-Gallon Village: traveling chef	A dish eaten as if in a dream is the ultimate dish! And that takes a little hypnosis, no?	
+CITY:002850	Ten-Gallon Village: traveling chef	Oh! That's it, the Vacuum Wakame with a Hypno Print I've been searching for!	
+CITY:002894	Ten-Gallon Village: traveling chef	Ah, how kind of you! Now I have all the ingredients. I can cook the greatest dish of all!	
+CITY:0028DC	Ten-Gallon Village: traveling chef	All I have to do now is wait for a customer who wants to eat it. Hahahaha!	
+CITY:002938	Ten-Gallon Village: traveling chef	Hmm, how strange. I've been waiting here all this time, but no customers have come.	
+CITY:00298C	Ten-Gallon Village: traveling chef	My greatest dish, with a hard melon, sleepy wakame, light parsley and a funny Spud Orb!	
+CITY:0029E4	Ten-Gallon Village: traveling chef	Heeey, anybody! Doesn't anybody want to eat?	
 CITY:006EB4	Robot guild	Guild Staff	
 CITY:006F0C	Robot guild	Hey, Pete! Long time no see! Getting along with your boss? Nobody's being mean to you, I hope?	
 CITY:006F64	Robot guild	...Oh, right! Good news! I have an upgrade kit that gives your IC a real boost!	

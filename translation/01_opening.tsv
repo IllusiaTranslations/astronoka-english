@@ -1,24 +1,24 @@
 ﻿Key	Part	English	Note
-INIT:004020	Name screen and licence	Start your Astro Farmer registration?	
-INIT:00404C	Name screen and licence	Please write down your name.	
-INIT:003EA4	Name screen and licence	Please enter your name.	
-INIT:003EC0	Name screen and licence	8 letters	longer names do not fit the save data
-INIT:003BE4	Name screen and licence	A-Z, 0-9	
-INIT:003BD4	Name screen and licence	a-z, 0-9	
-INIT:003C04	Name screen and licence	Hiragana	
-INIT:003BF4	Name screen and licence	Hiragana 2	
-INIT:003C24	Name screen and licence	Katakana	
-INIT:003C14	Name screen and licence	Katakana 2	
-INIT:003BAC	Name screen and licence	OK	
-INIT:003BB4	Name screen and licence	Quit	
-INIT:003BBC	Name screen and licence	Back	
-INIT:003BC4	Name screen and licence	Next	
-INIT:003BCC	Name screen and licence	Prev	
-INIT:003ECC	Name screen and licence	The name is blank.	
-INIT:003EE0	Name screen and licence	Register as {3}%s{1}?\nIs that all right?	
-INIT:003F08	Name screen and licence	Stop your Astro Farmer registration and go back to the title screen?	
-INIT:003F58	Name screen and licence	Name{>75}%s\nSite\nKnickerbocker System\nTen-Gallon District\nClass 3 Asteroid <{82}%c-%2d>\n\nPartner{>75}Yes{>117}No\n\nStandard Farm Robot\n<Pete Unit 1>	Name, Site, Partner: the printed brackets are as wide as the words in pictures.tsv (licence 1 0-2), change both. Yes / No stand before printed boxes
-INIT:003FE0	Name screen and licence	Your registration is complete. As of today, you're a space farmer too!	
+INIT:004020	Name screen and license	Start your Astro Farmer registration?	
+INIT:00404C	Name screen and license	Please write down your name.	
+INIT:003EA4	Name screen and license	Please enter your name.	
+INIT:003EC0	Name screen and license	8 letters	longer names do not fit the save data
+INIT:003BE4	Name screen and license	A-Z, 0-9	
+INIT:003BD4	Name screen and license	a-z, 0-9	
+INIT:003C04	Name screen and license	Hiragana	
+INIT:003BF4	Name screen and license	Hiragana 2	
+INIT:003C24	Name screen and license	Katakana	
+INIT:003C14	Name screen and license	Katakana 2	
+INIT:003BAC	Name screen and license	OK	
+INIT:003BB4	Name screen and license	Quit	
+INIT:003BBC	Name screen and license	Back	
+INIT:003BC4	Name screen and license	Next	
+INIT:003BCC	Name screen and license	Prev	
+INIT:003ECC	Name screen and license	The name is blank.	
+INIT:003EE0	Name screen and license	Register as {3}%s{1}?\nIs that all right?	
+INIT:003F08	Name screen and license	Stop your Astro Farmer registration and go back to the title screen?	
+INIT:003F58	Name screen and license	Name{>75}%s\nSite\nKnickerbocker System\nTen-Gallon District\nClass 3 Asteroid <{82}%c-%2d>\n\nPartner{>75}Yes{>117}No\n\nStandard Farm Robot\n<Pete Unit 1>	Name, Site, Partner: the printed brackets are as wide as the words in pictures.tsv (licence 1 0-2), change both. Yes / No stand before printed boxes
+INIT:003FE0	Name screen and license	Your registration is complete. As of today, you're a space farmer too!	
 INIT:00416C	Swapping with a second memory card	The space seed and My Baboo swap service will now start. Is that all right?	
 INIT:004120	Swapping with a second memory card	　　　　　　　%s\n{2}Seed Swap{1}  	the wide spaces in front are needed
 INIT:00410C	Swapping with a second memory card	%s\n{2}My Baboo{1}  	

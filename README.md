@@ -78,8 +78,8 @@ You need your own copy of the original Japanese game (SLPM-86088), disc 1, as a 
 | | Original .bin | After patching (v1.0) |
 |---|---|---|
 | **Size** | 292,064,304 bytes | 292,064,304 bytes |
-| **CRC32** | `44B96F3E` | `B267ECEE` |
-| **SHA-1** | `686726afd10925b69f98b3d1b2de7fcd51d3d4e4` | `aadbe3bd004154bb253df2ec9a855c7fac17a3eb` |
+| **CRC32** | `44B96F3E` | `77FCB79C` |
+| **SHA-1** | `686726afd10925b69f98b3d1b2de7fcd51d3d4e4` | `03a077b009def629867a8ed254c54895969dc70c` |
 
 > [!NOTE]
 > The patch was tested in an emulator (PCSX-Redux), not yet on a real PlayStation, and it has not been played from start to finish. Continue from memory card saves, not from save states made with another version of the disc.
